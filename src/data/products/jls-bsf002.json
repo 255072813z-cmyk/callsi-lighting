@@ -1,0 +1,134 @@
+{
+  "id": "jls-bsf002",
+  "brand": "CALLSI",
+  "section": "window-tree-wall-lights",
+  "productType": "luminaire",
+  "name": "LED Tree & Column Hugger Light",
+  "models": [
+    "JLS-BSF002"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "power",
+      "label": "Power",
+      "value": "12W"
+    },
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "DC24V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW/RGB/RGBW/1800-24000K"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off, DMX512"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "8/15/30/45/60°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / LUMILEDS / Taiwanese or Chinese brands (optional)"
+    },
+    {
+      "key": "moduleSize",
+      "label": "Module size",
+      "value": "L243 × W76 × H270 mm"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP65"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "value": "Optional: segments join without limit / ground spike"
+    }
+  ],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-bsf002",
+      "model": "JLS-BSF002",
+      "specs": {}
+    }
+  ],
+  "images": [
+    {
+      "key": "window-tree-wall-lights/img107",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 3200,
+      "height": 2483,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 310,
+          "path": "images/window-tree-wall-lights/img107-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 621,
+          "path": "images/window-tree-wall-lights/img107-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1242,
+          "path": "images/window-tree-wall-lights/img107-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "window-tree-wall-lights/img108",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 2628,
+      "height": 1927,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 293,
+          "path": "images/window-tree-wall-lights/img108-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 587,
+          "path": "images/window-tree-wall-lights/img108-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1173,
+          "path": "images/window-tree-wall-lights/img108-1600.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p40",
+    "printed": "40"
+  }
+}

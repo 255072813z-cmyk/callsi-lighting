@@ -1,0 +1,168 @@
+{
+  "id": "jls-sdb02",
+  "brand": "CALLSI",
+  "section": "underwater-inground",
+  "productType": "luminaire",
+  "name": "Underwater Wall Light",
+  "models": [
+    "JLS-SDB02"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "DC24V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW/RGB/RGBW/1800-24000K"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off, DMX512"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "8/15/30/45/60°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / LUMILEDS / Taiwanese or Chinese brands (optional)"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP68"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "304 stainless steel"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "value": "Optional pipe-clamp bracket"
+    }
+  ],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-sdb02-12w",
+      "model": "JLS-SDB02",
+      "specs": {
+        "power": "12W",
+        "dimensions": "Ø180 mm"
+      }
+    },
+    {
+      "id": "jls-sdb02-18w",
+      "model": "JLS-SDB02",
+      "specs": {
+        "power": "18W",
+        "dimensions": "Ø230 mm"
+      }
+    },
+    {
+      "id": "jls-sdb02-24w",
+      "model": "JLS-SDB02",
+      "specs": {
+        "power": "24W",
+        "dimensions": "Ø295 mm"
+      }
+    }
+  ],
+  "images": [
+    {
+      "key": "underwater-inground/img24",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 1612,
+      "height": 867,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 215,
+          "path": "images/underwater-inground/img24-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 430,
+          "path": "images/underwater-inground/img24-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 861,
+          "path": "images/underwater-inground/img24-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "underwater-inground/img23",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 1692,
+      "height": 928,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 219,
+          "path": "images/underwater-inground/img23-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 439,
+          "path": "images/underwater-inground/img23-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 878,
+          "path": "images/underwater-inground/img23-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "underwater-inground/img22",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 1433,
+      "height": 725,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 202,
+          "path": "images/underwater-inground/img22-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 405,
+          "path": "images/underwater-inground/img22-800.webp"
+        },
+        {
+          "w": 1433,
+          "h": 725,
+          "path": "images/underwater-inground/img22-1433.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p47",
+    "printed": "47"
+  }
+}

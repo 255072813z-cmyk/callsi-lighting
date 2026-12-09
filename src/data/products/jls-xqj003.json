@@ -1,0 +1,132 @@
+{
+  "id": "jls-xqj003",
+  "brand": "CALLSI",
+  "section": "wall-washers",
+  "productType": "luminaire",
+  "name": "LED Wall Washer",
+  "models": [
+    "JLS-XQJ003"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "power",
+      "label": "Power",
+      "value": "18W / 24W"
+    },
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "DC24V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "15/30/45/60/20*45/10*60°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / LUMILEDS / Taiwanese or Chinese brands (optional)"
+    },
+    {
+      "key": "dimensions",
+      "label": "Dimensions",
+      "value": "36 × 31 × 1000 mm"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP66"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium + glass"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "value": "Optional light baffle"
+    }
+  ],
+  "powerOptions": [
+    "18W",
+    "24W"
+  ],
+  "variants": [
+    {
+      "id": "jls-xqj003",
+      "model": "JLS-XQJ003",
+      "specs": {}
+    }
+  ],
+  "images": [
+    {
+      "key": "wall-washers/img159",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 3200,
+      "height": 1357,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 170,
+          "path": "images/wall-washers/img159-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 339,
+          "path": "images/wall-washers/img159-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 678,
+          "path": "images/wall-washers/img159-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "wall-washers/img159-disc-s1",
+      "role": "detail",
+      "presentation": "cutout",
+      "width": 559,
+      "height": 559,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 400,
+          "path": "images/wall-washers/img159-disc-s1-400.webp"
+        },
+        {
+          "w": 559,
+          "h": 559,
+          "path": "images/wall-washers/img159-disc-s1-559.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p12",
+    "printed": "12"
+  }
+}

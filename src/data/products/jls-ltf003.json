@@ -1,0 +1,157 @@
+{
+  "id": "jls-ltf003",
+  "brand": "CALLSI",
+  "section": "chain-lights-floodlights",
+  "productType": "luminaire",
+  "name": "LED Chain Light",
+  "models": [
+    "JLS-LTF003"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "power",
+      "label": "Power",
+      "value": "6W / 9W"
+    },
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "DC12/24V/AC220V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW/RGB/RGBW/1800-24000K"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off; DMX512"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "8/15/30/45/60°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / Chinese brands (optional)"
+    },
+    {
+      "key": "dimensions",
+      "label": "Dimensions",
+      "value": "L165 × W65 × H104 mm"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP65"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "die-cast aluminium"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "value": "Segments join without limit"
+    }
+  ],
+  "powerOptions": [
+    "6W",
+    "9W"
+  ],
+  "variants": [
+    {
+      "id": "jls-ltf003",
+      "model": "JLS-LTF003",
+      "specs": {}
+    }
+  ],
+  "images": [
+    {
+      "key": "chain-lights-floodlights/img60",
+      "role": "product",
+      "presentation": "studio-frame",
+      "width": 886,
+      "height": 738,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 333,
+          "path": "images/chain-lights-floodlights/img60-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 666,
+          "path": "images/chain-lights-floodlights/img60-800.webp"
+        }
+      ]
+    },
+    {
+      "key": "chain-lights-floodlights/img58",
+      "role": "product",
+      "presentation": "studio-frame",
+      "width": 1024,
+      "height": 238,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 93,
+          "path": "images/chain-lights-floodlights/img58-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 186,
+          "path": "images/chain-lights-floodlights/img58-800.webp"
+        },
+        {
+          "w": 1024,
+          "h": 238,
+          "path": "images/chain-lights-floodlights/img58-1024.webp"
+        }
+      ]
+    },
+    {
+      "key": "chain-lights-floodlights/img59",
+      "role": "dimension-drawing",
+      "presentation": "studio-frame",
+      "width": 921,
+      "height": 574,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 249,
+          "path": "images/chain-lights-floodlights/img59-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 499,
+          "path": "images/chain-lights-floodlights/img59-800.webp"
+        },
+        {
+          "w": 921,
+          "h": 574,
+          "path": "images/chain-lights-floodlights/img59-921.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p24",
+    "printed": "24"
+  }
+}

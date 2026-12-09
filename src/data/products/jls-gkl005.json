@@ -1,0 +1,188 @@
+{
+  "id": "jls-gkl005",
+  "brand": "CALLSI",
+  "section": "tunnel-highbay-control",
+  "productType": "luminaire",
+  "name": "LED High Bay Light",
+  "models": [
+    "JLS-GKL005"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "AC220V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "30/60°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / LUMILEDS / Taiwanese or Chinese brands (optional)"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP65"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium + glass"
+    }
+  ],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-gkl005-300-400w",
+      "model": "JLS-GKL005",
+      "specs": {
+        "power": "300 / 400W",
+        "dimensions": "469 × 469 × 191 mm"
+      }
+    },
+    {
+      "id": "jls-gkl005-500-600w",
+      "model": "JLS-GKL005",
+      "specs": {
+        "power": "500 / 600W",
+        "dimensions": "553 × 553 × 191 mm"
+      }
+    },
+    {
+      "id": "jls-gkl005-800-1000w",
+      "model": "JLS-GKL005",
+      "specs": {
+        "power": "800 / 1000W",
+        "dimensions": "648 × 620 × 200 mm"
+      }
+    }
+  ],
+  "images": [
+    {
+      "key": "tunnel-highbay-control/img113",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 2289,
+      "height": 2389,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 417,
+          "path": "images/tunnel-highbay-control/img113-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 835,
+          "path": "images/tunnel-highbay-control/img113-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1670,
+          "path": "images/tunnel-highbay-control/img113-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img111",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 1138,
+      "height": 3107,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 1092,
+          "path": "images/tunnel-highbay-control/img111-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 2184,
+          "path": "images/tunnel-highbay-control/img111-800.webp"
+        },
+        {
+          "w": 1138,
+          "h": 3107,
+          "path": "images/tunnel-highbay-control/img111-1138.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img109",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 2018,
+      "height": 2178,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 432,
+          "path": "images/tunnel-highbay-control/img109-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 863,
+          "path": "images/tunnel-highbay-control/img109-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1727,
+          "path": "images/tunnel-highbay-control/img109-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img112",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 2961,
+      "height": 2879,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 389,
+          "path": "images/tunnel-highbay-control/img112-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 778,
+          "path": "images/tunnel-highbay-control/img112-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1556,
+          "path": "images/tunnel-highbay-control/img112-1600.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p58",
+    "printed": "58"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "id": "jls-ctj004",
+  "brand": "CALLSI",
+  "section": "window-tree-wall-lights",
+  "productType": "luminaire",
+  "name": "LED Window-Sill Light",
+  "models": [
+    "JLS-CTJ004"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "power",
+      "label": "Power",
+      "value": "10W"
+    },
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "DC24V/AC220V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW/RGB/RGBW"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off, DMX512"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "3*180°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / Chinese brands (optional)"
+    },
+    {
+      "key": "dimensions",
+      "label": "Dimensions",
+      "value": "L100 × W100 × H40 mm"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP65"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium"
+    }
+  ],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-ctj004",
+      "model": "JLS-CTJ004",
+      "specs": {}
+    }
+  ],
+  "images": [
+    {
+      "key": "window-tree-wall-lights/img94",
+      "role": "product",
+      "presentation": "studio-frame",
+      "width": 1080,
+      "height": 1080,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 400,
+          "path": "images/window-tree-wall-lights/img94-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 800,
+          "path": "images/window-tree-wall-lights/img94-800.webp"
+        },
+        {
+          "w": 1080,
+          "h": 1080,
+          "path": "images/window-tree-wall-lights/img94-1080.webp"
+        }
+      ]
+    },
+    {
+      "key": "window-tree-wall-lights/img99",
+      "role": "product",
+      "presentation": "studio-frame",
+      "width": 1080,
+      "height": 1080,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 400,
+          "path": "images/window-tree-wall-lights/img99-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 800,
+          "path": "images/window-tree-wall-lights/img99-800.webp"
+        },
+        {
+          "w": 1080,
+          "h": 1080,
+          "path": "images/window-tree-wall-lights/img99-1080.webp"
+        }
+      ]
+    },
+    {
+      "key": "window-tree-wall-lights/img95",
+      "role": "product",
+      "presentation": "studio-frame",
+      "width": 1080,
+      "height": 1080,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 400,
+          "path": "images/window-tree-wall-lights/img95-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 800,
+          "path": "images/window-tree-wall-lights/img95-800.webp"
+        },
+        {
+          "w": 1080,
+          "h": 1080,
+          "path": "images/window-tree-wall-lights/img95-1080.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p38",
+    "printed": "38"
+  }
+}

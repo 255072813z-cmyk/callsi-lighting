@@ -1,0 +1,129 @@
+{
+  "id": "jls-ctj005",
+  "brand": "CALLSI",
+  "section": "window-tree-wall-lights",
+  "productType": "luminaire",
+  "name": "LED Window-Sill Light",
+  "models": [
+    "JLS-CTJ005"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "power",
+      "label": "Power",
+      "value": "18W"
+    },
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "DC24V/DC48V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW/RGB/RGBW"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off, DMX512"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "3*180°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / Chinese brands (optional)"
+    },
+    {
+      "key": "dimensions",
+      "label": "Dimensions",
+      "value": "L415 × W54 × H55 mm"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP65"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium"
+    }
+  ],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-ctj005",
+      "model": "JLS-CTJ005",
+      "specs": {}
+    }
+  ],
+  "images": [
+    {
+      "key": "window-tree-wall-lights/img101",
+      "role": "product",
+      "presentation": "studio-frame",
+      "width": 928,
+      "height": 457,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 197,
+          "path": "images/window-tree-wall-lights/img101-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 394,
+          "path": "images/window-tree-wall-lights/img101-800.webp"
+        },
+        {
+          "w": 928,
+          "h": 457,
+          "path": "images/window-tree-wall-lights/img101-928.webp"
+        }
+      ]
+    },
+    {
+      "key": "window-tree-wall-lights/img100",
+      "role": "dimension-drawing",
+      "presentation": "studio-frame",
+      "width": 1008,
+      "height": 223,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 88,
+          "path": "images/window-tree-wall-lights/img100-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 177,
+          "path": "images/window-tree-wall-lights/img100-800.webp"
+        },
+        {
+          "w": 1008,
+          "h": 223,
+          "path": "images/window-tree-wall-lights/img100-1008.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p38",
+    "printed": "38"
+  }
+}

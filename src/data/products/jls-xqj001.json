@@ -1,0 +1,128 @@
+{
+  "id": "jls-xqj001",
+  "brand": "CALLSI",
+  "section": "wall-washers",
+  "productType": "luminaire",
+  "name": "LED Wall Washer",
+  "models": [
+    "JLS-XQJ001"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "power",
+      "label": "Power",
+      "value": "18W / 24W / 36W"
+    },
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "DC24V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW/RGB/RGBW/1800-24000K"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off, DMX512"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "15/30/45/60/20*45/10*60°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / LUMILEDS / Taiwanese or Chinese brands (optional)"
+    },
+    {
+      "key": "dimensions",
+      "label": "Dimensions",
+      "value": "36 × 33 × 1000 mm"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP66"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium + glass"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "value": "Optional light baffle"
+    }
+  ],
+  "powerOptions": [
+    "18W",
+    "24W",
+    "36W"
+  ],
+  "variants": [
+    {
+      "id": "jls-xqj001",
+      "model": "JLS-XQJ001",
+      "specs": {}
+    }
+  ],
+  "images": [
+    {
+      "key": "wall-washers/img166",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 3189,
+      "height": 1070,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 134,
+          "path": "images/wall-washers/img166-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 268,
+          "path": "images/wall-washers/img166-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 537,
+          "path": "images/wall-washers/img166-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "wall-washers/img167-disc-s1",
+      "role": "detail",
+      "presentation": "cutout",
+      "width": 469,
+      "height": 469,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 400,
+          "path": "images/wall-washers/img167-disc-s1-400.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p11",
+    "printed": "11"
+  }
+}

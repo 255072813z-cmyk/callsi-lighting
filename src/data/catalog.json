@@ -1,0 +1,1189 @@
+{
+  "sections": {
+    "company-profile": {
+      "slug": "company-profile",
+      "title": "Cover & Company Profile",
+      "order": 0,
+      "categories": []
+    },
+    "linear-facade-roof-tile": {
+      "slug": "linear-facade-roof-tile",
+      "title": "Linear Facade & Roof Tile Lights",
+      "order": 1,
+      "categories": [
+        {
+          "name": "LED Linear Light",
+          "blurb": "For large-area facade media displays, building outlines, decorative lighting of interior and exterior surfaces and short-range wall washing. Simple, reliable installation; available in several lengths.",
+          "page": "p01"
+        },
+        {
+          "name": "LED Roof Tile Light",
+          "blurb": "For temples, villas, scenic areas, memorial archways and other traditional-style buildings.",
+          "page": "p10"
+        }
+      ]
+    },
+    "wall-washers": {
+      "slug": "wall-washers",
+      "title": "Wall Washers",
+      "order": 2,
+      "categories": [
+        {
+          "name": "LED Wall Washer",
+          "blurb": "Widely used for panoramic floodlighting of interior and exterior walls — government lighting projects, commercial venues, stages, conference rooms, displays, historic building complexes, cultural squares, elevated interchanges, building facades and landmarks; landscape buildings and outdoor squares; and colour washing of landscape features, walls and exhibits.",
+          "page": "p11"
+        }
+      ]
+    },
+    "chain-lights-floodlights": {
+      "slug": "chain-lights-floodlights",
+      "title": "Chain Lights & Floodlights",
+      "order": 3,
+      "categories": [
+        {
+          "name": "LED Chain Light",
+          "blurb": "For defined lighting zones, landscape colour washing and building facades, columns, stages and other places that call for a compact fixture.",
+          "page": "p23"
+        },
+        {
+          "name": "LED Floodlight",
+          "blurb": "Widely used for building facades, squares, leisure sports grounds, stages, billboards, rockeries, exterior building lighting, landscape lighting, signage and wayfinding lighting, indoor display lighting, entertainment venues and stage lighting, bridges and similar.",
+          "page": "p25"
+        },
+        {
+          "name": "LED Window-Sill Light",
+          "blurb": "For corridors, hotel windows, exterior wall projects, residential buildings, outdoor steps and similar.",
+          "page": "p36"
+        }
+      ]
+    },
+    "window-tree-wall-lights": {
+      "slug": "window-tree-wall-lights",
+      "title": "Window-Sill, Tree-Hugger & Wall Lights",
+      "order": 4,
+      "categories": [
+        {
+          "name": "LED Tree & Column Hugger Light",
+          "blurb": "For lighting trees.",
+          "page": "p39"
+        },
+        {
+          "name": "LED Wall Light",
+          "blurb": "For outdoor lighting of residential estates, villas, traditional-style buildings, promenades and similar.",
+          "page": "p41"
+        }
+      ]
+    },
+    "pixel-dots": {
+      "slug": "pixel-dots",
+      "title": "Pixel Dot Lights",
+      "order": 5,
+      "categories": [
+        {
+          "name": "LED Pixel Dot Light",
+          "blurb": "For outdoor accent and pattern-display lighting on building signage, KTV venues, bars, curtain walls, bridges, traditional-style buildings and similar.",
+          "page": "p43"
+        }
+      ]
+    },
+    "underwater-inground": {
+      "slug": "underwater-inground",
+      "title": "Underwater & Inground Lights",
+      "order": 6,
+      "categories": [
+        {
+          "name": "LED Underwater Light",
+          "blurb": "Widely used for underwater landscape lighting in parks, large swimming pools, fountains, aquariums and similar venues.",
+          "page": "p47"
+        },
+        {
+          "name": "LED Inground Light",
+          "blurb": "Widely used for outdoor lighting of plazas, parks and leisure venues; decorative lighting of park greenery, lawns, squares, courtyards, flower beds and pedestrian streets; and night-time lighting of waterfalls and underwater in fountains — adding colour to everyday life.",
+          "page": "p49"
+        }
+      ]
+    },
+    "tunnel-highbay-control": {
+      "slug": "tunnel-highbay-control",
+      "title": "Tunnel & High Bay Lights, Power & Control",
+      "order": 7,
+      "categories": [
+        {
+          "name": "LED Tunnel Light",
+          "blurb": "For road tunnels, sports courts, stadiums and similar outdoor lighting.",
+          "page": "p53"
+        },
+        {
+          "name": "LED Tower Crane & High Bay Light",
+          "blurb": "For large-area lighting of construction sites, factories, warehouses, sports halls and similar venues.",
+          "page": "p56"
+        }
+      ]
+    }
+  },
+  "series": {
+    "jls-xtj001": {
+      "id": "jls-xtj001",
+      "section": "linear-facade-roof-tile",
+      "name": "LED Linear Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XTJ001"
+      ],
+      "order": 101000,
+      "page": "p01"
+    },
+    "jls-xtj002": {
+      "id": "jls-xtj002",
+      "section": "linear-facade-roof-tile",
+      "name": "LED Linear Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XTJ002"
+      ],
+      "order": 101100,
+      "page": "p02"
+    },
+    "jls-xt2223a48": {
+      "id": "jls-xt2223a48",
+      "section": "linear-facade-roof-tile",
+      "name": "LED Linear Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XT2223A48"
+      ],
+      "order": 102000,
+      "page": "p03"
+    },
+    "jls-xtl001": {
+      "id": "jls-xtl001",
+      "section": "linear-facade-roof-tile",
+      "name": "LED Linear Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XTL001"
+      ],
+      "order": 102100,
+      "page": "p04"
+    },
+    "jls-xtl002": {
+      "id": "jls-xtl002",
+      "section": "linear-facade-roof-tile",
+      "name": "LED Linear Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XTL002"
+      ],
+      "order": 102101,
+      "page": "p04"
+    },
+    "jls-xtl003-a": {
+      "id": "jls-xtl003-a",
+      "section": "linear-facade-roof-tile",
+      "name": "LED Linear Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XTL003-A"
+      ],
+      "order": 103000,
+      "page": "p05"
+    },
+    "jls-xtl003-b": {
+      "id": "jls-xtl003-b",
+      "section": "linear-facade-roof-tile",
+      "name": "LED Linear Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XTL003-B"
+      ],
+      "order": 103001,
+      "page": "p05"
+    },
+    "jls-xtl004": {
+      "id": "jls-xtl004",
+      "section": "linear-facade-roof-tile",
+      "name": "LED Linear Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XTL004"
+      ],
+      "order": 103100,
+      "page": "p06"
+    },
+    "jls-xtl005-a": {
+      "id": "jls-xtl005-a",
+      "section": "linear-facade-roof-tile",
+      "name": "LED Linear Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XTL005-A"
+      ],
+      "order": 103101,
+      "page": "p06"
+    },
+    "jls-xtl005-b": {
+      "id": "jls-xtl005-b",
+      "section": "linear-facade-roof-tile",
+      "name": "LED Linear Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XTL005-B"
+      ],
+      "order": 104000,
+      "page": "p07"
+    },
+    "jls-xtl006": {
+      "id": "jls-xtl006",
+      "section": "linear-facade-roof-tile",
+      "name": "LED Linear Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XTL006"
+      ],
+      "order": 104001,
+      "page": "p07"
+    },
+    "jls-xtl007": {
+      "id": "jls-xtl007",
+      "section": "linear-facade-roof-tile",
+      "name": "LED Linear Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XTL007"
+      ],
+      "order": 104100,
+      "page": "p08"
+    },
+    "jls-xtl008-a": {
+      "id": "jls-xtl008-a",
+      "section": "linear-facade-roof-tile",
+      "name": "LED Linear Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XTL008-A",
+        "JLS-XTL008-B"
+      ],
+      "order": 104101,
+      "page": "p08"
+    },
+    "jls-xtl009": {
+      "id": "jls-xtl009",
+      "section": "linear-facade-roof-tile",
+      "name": "LED Linear Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XTL009"
+      ],
+      "order": 105000,
+      "page": "p09"
+    },
+    "jls-xtl010": {
+      "id": "jls-xtl010",
+      "section": "linear-facade-roof-tile",
+      "name": "LED Linear Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XTL010"
+      ],
+      "order": 105001,
+      "page": "p09"
+    },
+    "jls-wll001": {
+      "id": "jls-wll001",
+      "section": "linear-facade-roof-tile",
+      "name": "LED Roof Tile Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-WLL001"
+      ],
+      "order": 105100,
+      "page": "p10"
+    },
+    "jls-xqj001": {
+      "id": "jls-xqj001",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQJ001"
+      ],
+      "order": 201000,
+      "page": "p11"
+    },
+    "jls-xqj002": {
+      "id": "jls-xqj002",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQJ002"
+      ],
+      "order": 201100,
+      "page": "p12"
+    },
+    "jls-xqj003": {
+      "id": "jls-xqj003",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQJ003"
+      ],
+      "order": 201101,
+      "page": "p12"
+    },
+    "jls-xqj004": {
+      "id": "jls-xqj004",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQJ004"
+      ],
+      "order": 202000,
+      "page": "p13"
+    },
+    "jls-xqj005": {
+      "id": "jls-xqj005",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQJ005"
+      ],
+      "order": 202001,
+      "page": "p13"
+    },
+    "jls-xqj006": {
+      "id": "jls-xqj006",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQJ006"
+      ],
+      "order": 202100,
+      "page": "p14"
+    },
+    "jls-xqj007": {
+      "id": "jls-xqj007",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQJ007"
+      ],
+      "order": 202101,
+      "page": "p14"
+    },
+    "jls-xqj008": {
+      "id": "jls-xqj008",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQJ008"
+      ],
+      "order": 203000,
+      "page": "p15"
+    },
+    "jls-xqj009": {
+      "id": "jls-xqj009",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQJ009"
+      ],
+      "order": 203001,
+      "page": "p15"
+    },
+    "jls-xqj010": {
+      "id": "jls-xqj010",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQJ010"
+      ],
+      "order": 203100,
+      "page": "p16"
+    },
+    "jls-xql01-a": {
+      "id": "jls-xql01-a",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQL01-A"
+      ],
+      "order": 203101,
+      "page": "p16"
+    },
+    "jls-xql01-b": {
+      "id": "jls-xql01-b",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQL01-B"
+      ],
+      "order": 204000,
+      "page": "p17"
+    },
+    "jls-xql01-c": {
+      "id": "jls-xql01-c",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQL01-C"
+      ],
+      "order": 204001,
+      "page": "p17"
+    },
+    "jls-xql002": {
+      "id": "jls-xql002",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQL002"
+      ],
+      "order": 204100,
+      "page": "p18"
+    },
+    "jls-xql003": {
+      "id": "jls-xql003",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQL003"
+      ],
+      "order": 204101,
+      "page": "p18"
+    },
+    "jls-xql004": {
+      "id": "jls-xql004",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQL004"
+      ],
+      "order": 205000,
+      "page": "p19"
+    },
+    "jls-xql005": {
+      "id": "jls-xql005",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQL005"
+      ],
+      "order": 205001,
+      "page": "p19"
+    },
+    "jls-xql006-a": {
+      "id": "jls-xql006-a",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQL006-A"
+      ],
+      "order": 205100,
+      "page": "p20"
+    },
+    "jls-xql006-b": {
+      "id": "jls-xql006-b",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQL006-B"
+      ],
+      "order": 205101,
+      "page": "p20"
+    },
+    "jls-xql007": {
+      "id": "jls-xql007",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQL007"
+      ],
+      "order": 206000,
+      "page": "p21"
+    },
+    "jls-xql008": {
+      "id": "jls-xql008",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQL008"
+      ],
+      "order": 206001,
+      "page": "p21"
+    },
+    "jls-xql009": {
+      "id": "jls-xql009",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQL009"
+      ],
+      "order": 206100,
+      "page": "p22"
+    },
+    "jls-xql010": {
+      "id": "jls-xql010",
+      "section": "wall-washers",
+      "name": "LED Wall Washer",
+      "productType": "luminaire",
+      "models": [
+        "JLS-XQL010"
+      ],
+      "order": 206101,
+      "page": "p22"
+    },
+    "jls-ltf001": {
+      "id": "jls-ltf001",
+      "section": "chain-lights-floodlights",
+      "name": "LED Chain Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-LTF001"
+      ],
+      "order": 301000,
+      "page": "p23"
+    },
+    "jls-ltf002": {
+      "id": "jls-ltf002",
+      "section": "chain-lights-floodlights",
+      "name": "LED Chain Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-LTF002"
+      ],
+      "order": 301100,
+      "page": "p24"
+    },
+    "jls-ltf003": {
+      "id": "jls-ltf003",
+      "section": "chain-lights-floodlights",
+      "name": "LED Chain Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-LTF003"
+      ],
+      "order": 301101,
+      "page": "p24"
+    },
+    "jls-tgf001": {
+      "id": "jls-tgf001",
+      "section": "chain-lights-floodlights",
+      "name": "Low-Wattage Floodlight",
+      "productType": "luminaire",
+      "models": [
+        "JLS-TGF001",
+        "JLS-TGF002"
+      ],
+      "order": 302000,
+      "page": "p25"
+    },
+    "jls-tgf003": {
+      "id": "jls-tgf003",
+      "section": "chain-lights-floodlights",
+      "name": "Camera-Style Floodlight",
+      "productType": "luminaire",
+      "models": [
+        "JLS-TGF003",
+        "JLS-TGF004"
+      ],
+      "order": 302100,
+      "page": "p26"
+    },
+    "jls-tgf005": {
+      "id": "jls-tgf005",
+      "section": "chain-lights-floodlights",
+      "name": "Wheel-Style Floodlight",
+      "productType": "luminaire",
+      "models": [
+        "JLS-TGF005"
+      ],
+      "order": 302101,
+      "page": "p26"
+    },
+    "jls-tgf006": {
+      "id": "jls-tgf006",
+      "section": "chain-lights-floodlights",
+      "name": "Watermelon-Style Floodlight",
+      "productType": "luminaire",
+      "models": [
+        "JLS-TGF006"
+      ],
+      "order": 303000,
+      "page": "p27"
+    },
+    "jls-tgf007": {
+      "id": "jls-tgf007",
+      "section": "chain-lights-floodlights",
+      "name": "Round Floodlight",
+      "productType": "luminaire",
+      "models": [
+        "JLS-TGF007"
+      ],
+      "order": 303001,
+      "page": "p27"
+    },
+    "jls-tgf008": {
+      "id": "jls-tgf008",
+      "section": "chain-lights-floodlights",
+      "name": "Round Floodlight",
+      "productType": "luminaire",
+      "models": [
+        "JLS-TGF008"
+      ],
+      "order": 303100,
+      "page": "p28"
+    },
+    "jls-tgf009": {
+      "id": "jls-tgf009",
+      "section": "chain-lights-floodlights",
+      "name": "Cube-Style Floodlight",
+      "productType": "luminaire",
+      "models": [
+        "JLS-TGF009"
+      ],
+      "order": 303101,
+      "page": "p28"
+    },
+    "jls-tgf010": {
+      "id": "jls-tgf010",
+      "section": "chain-lights-floodlights",
+      "name": "Square Floodlight",
+      "productType": "luminaire",
+      "models": [
+        "JLS-TGF010"
+      ],
+      "order": 304000,
+      "page": "p29"
+    },
+    "jls-tgf011": {
+      "id": "jls-tgf011",
+      "section": "chain-lights-floodlights",
+      "name": "Square Floodlight",
+      "productType": "luminaire",
+      "models": [
+        "JLS-TGF011"
+      ],
+      "order": 304100,
+      "page": "p30"
+    },
+    "jls-tgf012": {
+      "id": "jls-tgf012",
+      "section": "chain-lights-floodlights",
+      "name": "Rectangular Floodlight",
+      "productType": "luminaire",
+      "models": [
+        "JLS-TGF012"
+      ],
+      "order": 304101,
+      "page": "p30"
+    },
+    "jls-tgf013": {
+      "id": "jls-tgf013",
+      "section": "chain-lights-floodlights",
+      "name": "High-Wattage Floodlight",
+      "productType": "luminaire",
+      "models": [
+        "JLS-TGF013"
+      ],
+      "order": 305000,
+      "page": "p31"
+    },
+    "jls-tgf014": {
+      "id": "jls-tgf014",
+      "section": "chain-lights-floodlights",
+      "name": "Structurally Waterproof Floodlight",
+      "productType": "luminaire",
+      "models": [
+        "JLS-TGF014"
+      ],
+      "order": 305001,
+      "page": "p31"
+    },
+    "jls-tgf015": {
+      "id": "jls-tgf015",
+      "section": "chain-lights-floodlights",
+      "name": "Round Floodlight",
+      "productType": "luminaire",
+      "models": [
+        "JLS-TGF015"
+      ],
+      "order": 305100,
+      "page": "p32"
+    },
+    "jls-tgf016": {
+      "id": "jls-tgf016",
+      "section": "chain-lights-floodlights",
+      "name": "Square Floodlight",
+      "productType": "luminaire",
+      "models": [
+        "JLS-TGF016"
+      ],
+      "order": 306000,
+      "page": "p33"
+    },
+    "jls-tgf017": {
+      "id": "jls-tgf017",
+      "section": "chain-lights-floodlights",
+      "name": "Square Floodlight",
+      "productType": "luminaire",
+      "models": [
+        "JLS-TGF017"
+      ],
+      "order": 306001,
+      "page": "p33"
+    },
+    "jls-tgf018": {
+      "id": "jls-tgf018",
+      "section": "chain-lights-floodlights",
+      "name": "Round Floodlight",
+      "productType": "luminaire",
+      "models": [
+        "JLS-TGF018"
+      ],
+      "order": 306100,
+      "page": "p34"
+    },
+    "jls-tgf019": {
+      "id": "jls-tgf019",
+      "section": "chain-lights-floodlights",
+      "name": "Square Floodlight",
+      "productType": "luminaire",
+      "models": [
+        "JLS-TGF019"
+      ],
+      "order": 306101,
+      "page": "p34"
+    },
+    "jls-tgf020": {
+      "id": "jls-tgf020",
+      "section": "chain-lights-floodlights",
+      "name": "Square Floodlight",
+      "productType": "luminaire",
+      "models": [
+        "JLS-TGF020"
+      ],
+      "order": 307000,
+      "page": "p35"
+    },
+    "jls-ctj001": {
+      "id": "jls-ctj001",
+      "section": "chain-lights-floodlights",
+      "name": "LED Window-Sill Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-CTJ001"
+      ],
+      "order": 307100,
+      "page": "p36"
+    },
+    "jls-ctj002": {
+      "id": "jls-ctj002",
+      "section": "window-tree-wall-lights",
+      "name": "LED Window-Sill Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-CTJ002"
+      ],
+      "order": 401000,
+      "page": "p37"
+    },
+    "jls-ctj003": {
+      "id": "jls-ctj003",
+      "section": "window-tree-wall-lights",
+      "name": "LED Window-Sill Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-CTJ003"
+      ],
+      "order": 401001,
+      "page": "p37"
+    },
+    "jls-ctj004": {
+      "id": "jls-ctj004",
+      "section": "window-tree-wall-lights",
+      "name": "LED Window-Sill Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-CTJ004"
+      ],
+      "order": 401100,
+      "page": "p38"
+    },
+    "jls-ctj005": {
+      "id": "jls-ctj005",
+      "section": "window-tree-wall-lights",
+      "name": "LED Window-Sill Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-CTJ005"
+      ],
+      "order": 401101,
+      "page": "p38"
+    },
+    "jls-bsf001": {
+      "id": "jls-bsf001",
+      "section": "window-tree-wall-lights",
+      "name": "LED Tree & Column Hugger Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-BSF001"
+      ],
+      "order": 402000,
+      "page": "p39"
+    },
+    "jls-bsf002": {
+      "id": "jls-bsf002",
+      "section": "window-tree-wall-lights",
+      "name": "LED Tree & Column Hugger Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-BSF002"
+      ],
+      "order": 402100,
+      "page": "p40"
+    },
+    "jls-bsf003": {
+      "id": "jls-bsf003",
+      "section": "window-tree-wall-lights",
+      "name": "LED Tree & Column Hugger Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-BSF003"
+      ],
+      "order": 402101,
+      "page": "p40"
+    },
+    "jls-bdj01": {
+      "id": "jls-bdj01",
+      "section": "window-tree-wall-lights",
+      "name": "LED Square Wall Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-BDJ01"
+      ],
+      "order": 403000,
+      "page": "p41"
+    },
+    "jls-bdj02": {
+      "id": "jls-bdj02",
+      "section": "window-tree-wall-lights",
+      "name": "LED Two-Way Wall Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-BDJ02"
+      ],
+      "order": 403100,
+      "page": "p42"
+    },
+    "jls-bdj03": {
+      "id": "jls-bdj03",
+      "section": "window-tree-wall-lights",
+      "name": "LED Small Wall Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-BDJ03"
+      ],
+      "order": 403101,
+      "page": "p42"
+    },
+    "jls-dgye01": {
+      "id": "jls-dgye01",
+      "section": "pixel-dots",
+      "name": "Secondary-Encapsulated Pixel Dot Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-DGYE01",
+        "JLS-DGYE02"
+      ],
+      "order": 501000,
+      "page": "p43"
+    },
+    "jls-dgye03": {
+      "id": "jls-dgye03",
+      "section": "pixel-dots",
+      "name": "Secondary-Encapsulated Pixel Dot Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-DGYE03",
+        "JLS-DGYE04"
+      ],
+      "order": 501100,
+      "page": "p44"
+    },
+    "jls-dgye05": {
+      "id": "jls-dgye05",
+      "section": "pixel-dots",
+      "name": "Secondary-Encapsulated Pixel Dot Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-DGYE05",
+        "JLS-DGYE06"
+      ],
+      "order": 501101,
+      "page": "p44"
+    },
+    "jls-dgye07": {
+      "id": "jls-dgye07",
+      "section": "pixel-dots",
+      "name": "Secondary-Encapsulated Pixel Dot Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-DGYE07",
+        "JLS-DGYE08"
+      ],
+      "order": 502000,
+      "page": "p45"
+    },
+    "jls-dgye09": {
+      "id": "jls-dgye09",
+      "section": "pixel-dots",
+      "name": "Square Secondary-Encapsulated Pixel Dot Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-DGYE09"
+      ],
+      "order": 502001,
+      "page": "p45"
+    },
+    "jls-dgyf01": {
+      "id": "jls-dgyf01",
+      "section": "pixel-dots",
+      "name": "LED Pixel Dot Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-DGYF01"
+      ],
+      "order": 502100,
+      "page": "p46"
+    },
+    "jls-sdb02": {
+      "id": "jls-sdb02",
+      "section": "underwater-inground",
+      "name": "Underwater Wall Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-SDB02"
+      ],
+      "order": 601000,
+      "page": "p47"
+    },
+    "jls-sdf01": {
+      "id": "jls-sdf01",
+      "section": "underwater-inground",
+      "name": "LED Underwater Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-SDF01"
+      ],
+      "order": 601100,
+      "page": "p48"
+    },
+    "jls-dmj01": {
+      "id": "jls-dmj01",
+      "section": "underwater-inground",
+      "name": "LED Inground Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-DMJ01"
+      ],
+      "order": 602000,
+      "page": "p49"
+    },
+    "jls-dmf02": {
+      "id": "jls-dmf02",
+      "section": "underwater-inground",
+      "name": "LED Inground Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-DMF02"
+      ],
+      "order": 602100,
+      "page": "p50"
+    },
+    "jls-dmt03": {
+      "id": "jls-dmt03",
+      "section": "underwater-inground",
+      "name": "LED Inground Light, Externally Adjustable Angle",
+      "productType": "luminaire",
+      "models": [
+        "JLS-DMT03"
+      ],
+      "order": 603000,
+      "page": "p51"
+    },
+    "jls-dmm04": {
+      "id": "jls-dmm04",
+      "section": "underwater-inground",
+      "name": "LED Surface-Mounted Inground Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-DMM04"
+      ],
+      "order": 603001,
+      "page": "p51"
+    },
+    "jls-dmm05": {
+      "id": "jls-dmm05",
+      "section": "underwater-inground",
+      "name": "LED Linear Inground Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-DMM05"
+      ],
+      "order": 603100,
+      "page": "p52"
+    },
+    "jls-bdf06": {
+      "id": "jls-bdf06",
+      "section": "underwater-inground",
+      "name": "LED Walkway Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-BDF06"
+      ],
+      "order": 603101,
+      "page": "p52"
+    },
+    "jls-sdj001": {
+      "id": "jls-sdj001",
+      "section": "tunnel-highbay-control",
+      "name": "Project-Grade Tunnel Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-SDJ001"
+      ],
+      "order": 701100,
+      "page": "p54"
+    },
+    "jls-sdj002": {
+      "id": "jls-sdj002",
+      "section": "tunnel-highbay-control",
+      "name": "Economy Tunnel Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-SDJ002"
+      ],
+      "order": 701101,
+      "page": "p54"
+    },
+    "jls-sdj003": {
+      "id": "jls-sdj003",
+      "section": "tunnel-highbay-control",
+      "name": "High-Wattage Tunnel Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-SDJ003"
+      ],
+      "order": 702000,
+      "page": "p55"
+    },
+    "jls-sdj004": {
+      "id": "jls-sdj004",
+      "section": "tunnel-highbay-control",
+      "name": "High-Wattage Tunnel Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-SDJ004"
+      ],
+      "order": 702001,
+      "page": "p55"
+    },
+    "jls-gkl001": {
+      "id": "jls-gkl001",
+      "section": "tunnel-highbay-control",
+      "name": "LED High Bay Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-GKL001"
+      ],
+      "order": 702100,
+      "page": "p56"
+    },
+    "jls-gkl002": {
+      "id": "jls-gkl002",
+      "section": "tunnel-highbay-control",
+      "name": "LED High Bay Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-GKL002"
+      ],
+      "order": 703000,
+      "page": "p57"
+    },
+    "jls-gkl003": {
+      "id": "jls-gkl003",
+      "section": "tunnel-highbay-control",
+      "name": "LED Projector Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-GKL003"
+      ],
+      "order": 703001,
+      "page": "p57"
+    },
+    "jls-gkl004": {
+      "id": "jls-gkl004",
+      "section": "tunnel-highbay-control",
+      "name": "LED Projector Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-GKL004"
+      ],
+      "order": 703100,
+      "page": "p58"
+    },
+    "jls-gkl005": {
+      "id": "jls-gkl005",
+      "section": "tunnel-highbay-control",
+      "name": "LED High Bay Light",
+      "productType": "luminaire",
+      "models": [
+        "JLS-GKL005"
+      ],
+      "order": 703101,
+      "page": "p58"
+    },
+    "jls-plc24v-400w": {
+      "id": "jls-plc24v-400w",
+      "section": "tunnel-highbay-control",
+      "name": "Full-CCT Dimming Power Supply — Dimming & Colour-Tuning Series",
+      "productType": "power-supply",
+      "models": [
+        "JLS-PLC24V-400W"
+      ],
+      "order": 704000,
+      "page": "p59"
+    },
+    "jls-4g-plc10kw": {
+      "id": "jls-4g-plc10kw",
+      "section": "tunnel-highbay-control",
+      "name": "4G Remote Control System — PLC Dual-Colour Series",
+      "productType": "controller",
+      "models": [
+        "JLS-4G-PLC10KW"
+      ],
+      "order": 704100,
+      "page": "p60"
+    }
+  }
+}

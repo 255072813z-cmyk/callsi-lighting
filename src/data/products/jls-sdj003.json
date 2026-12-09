@@ -1,0 +1,257 @@
+{
+  "id": "jls-sdj003",
+  "brand": "CALLSI",
+  "section": "tunnel-highbay-control",
+  "productType": "luminaire",
+  "name": "High-Wattage Tunnel Light",
+  "models": [
+    "JLS-SDJ003"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "AC220V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "20/40/60/90°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / LUMILEDS / Taiwanese or Chinese brands (optional)"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP65"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium + PC"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "value": "Segments join without limit"
+    }
+  ],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-sdj003-100w",
+      "model": "JLS-SDJ003",
+      "specs": {
+        "power": "100W",
+        "dimensions": "366 × 249 × 142 mm"
+      }
+    },
+    {
+      "id": "jls-sdj003-200w",
+      "model": "JLS-SDJ003",
+      "specs": {
+        "power": "200W",
+        "dimensions": "366 × 311 × 142 mm"
+      }
+    },
+    {
+      "id": "jls-sdj003-300w",
+      "model": "JLS-SDJ003",
+      "specs": {
+        "power": "300W",
+        "dimensions": "366 × 436 × 142 mm"
+      }
+    },
+    {
+      "id": "jls-sdj003-400w",
+      "model": "JLS-SDJ003",
+      "specs": {
+        "power": "400W",
+        "dimensions": "366 × 561 × 142 mm"
+      }
+    },
+    {
+      "id": "jls-sdj003-500w",
+      "model": "JLS-SDJ003",
+      "specs": {
+        "power": "500W",
+        "dimensions": "366 × 686 × 142 mm"
+      }
+    },
+    {
+      "id": "jls-sdj003-600w",
+      "model": "JLS-SDJ003",
+      "specs": {
+        "power": "600W",
+        "dimensions": "366 × 811 × 142 mm"
+      }
+    }
+  ],
+  "images": [
+    {
+      "key": "tunnel-highbay-control/img79",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 820,
+      "height": 1970,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 961,
+          "path": "images/tunnel-highbay-control/img79-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 1922,
+          "path": "images/tunnel-highbay-control/img79-800.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img74",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 1582,
+      "height": 1209,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 306,
+          "path": "images/tunnel-highbay-control/img74-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 611,
+          "path": "images/tunnel-highbay-control/img74-800.webp"
+        },
+        {
+          "w": 1582,
+          "h": 1209,
+          "path": "images/tunnel-highbay-control/img74-1582.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img78",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 869,
+      "height": 1777,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 818,
+          "path": "images/tunnel-highbay-control/img78-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 1636,
+          "path": "images/tunnel-highbay-control/img78-800.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img77",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 1083,
+      "height": 1873,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 692,
+          "path": "images/tunnel-highbay-control/img77-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 1384,
+          "path": "images/tunnel-highbay-control/img77-800.webp"
+        },
+        {
+          "w": 1083,
+          "h": 1873,
+          "path": "images/tunnel-highbay-control/img77-1083.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img76",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 1256,
+      "height": 1639,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 522,
+          "path": "images/tunnel-highbay-control/img76-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 1044,
+          "path": "images/tunnel-highbay-control/img76-800.webp"
+        },
+        {
+          "w": 1256,
+          "h": 1639,
+          "path": "images/tunnel-highbay-control/img76-1256.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img75",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 1498,
+      "height": 1453,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 388,
+          "path": "images/tunnel-highbay-control/img75-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 776,
+          "path": "images/tunnel-highbay-control/img75-800.webp"
+        },
+        {
+          "w": 1498,
+          "h": 1453,
+          "path": "images/tunnel-highbay-control/img75-1498.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p55",
+    "printed": "55"
+  }
+}

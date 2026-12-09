@@ -1,0 +1,129 @@
+{
+  "id": "jls-ctj001",
+  "brand": "CALLSI",
+  "section": "chain-lights-floodlights",
+  "productType": "luminaire",
+  "name": "LED Window-Sill Light",
+  "models": [
+    "JLS-CTJ001"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "power",
+      "label": "Power",
+      "value": "10W"
+    },
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "DC24V/AC220V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW/RGB/RGBW"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off, DMX512"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "3*180°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / Chinese brands (optional)"
+    },
+    {
+      "key": "dimensions",
+      "label": "Dimensions",
+      "value": "L120 × W70 × H75 mm"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP65"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium"
+    }
+  ],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-ctj001",
+      "model": "JLS-CTJ001",
+      "specs": {}
+    }
+  ],
+  "images": [
+    {
+      "key": "chain-lights-floodlights/img155",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 1502,
+      "height": 1249,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 333,
+          "path": "images/chain-lights-floodlights/img155-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 665,
+          "path": "images/chain-lights-floodlights/img155-800.webp"
+        },
+        {
+          "w": 1502,
+          "h": 1249,
+          "path": "images/chain-lights-floodlights/img155-1502.webp"
+        }
+      ]
+    },
+    {
+      "key": "chain-lights-floodlights/img156-disc-s7",
+      "role": "detail",
+      "presentation": "cutout",
+      "width": 1834,
+      "height": 1834,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 400,
+          "path": "images/chain-lights-floodlights/img156-disc-s7-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 800,
+          "path": "images/chain-lights-floodlights/img156-disc-s7-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1600,
+          "path": "images/chain-lights-floodlights/img156-disc-s7-1600.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p36",
+    "printed": "36"
+  }
+}

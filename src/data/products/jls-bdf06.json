@@ -1,0 +1,153 @@
+{
+  "id": "jls-bdf06",
+  "brand": "CALLSI",
+  "section": "underwater-inground",
+  "productType": "luminaire",
+  "name": "LED Walkway Light",
+  "models": [
+    "JLS-BDF06"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "DC24V/AC220V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW/RGB/RGBW/1800-24000K"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off, DMX512"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "8/15/30/45/60°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / LUMILEDS / Taiwanese or Chinese brands (optional)"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP65"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "value": "Bottom or side cable exit (optional)"
+    }
+  ],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-bdf06-2w",
+      "model": "JLS-BDF06",
+      "specs": {
+        "power": "2W",
+        "dimensions": "Ø100 × 35 mm"
+      }
+    },
+    {
+      "id": "jls-bdf06-3w",
+      "model": "JLS-BDF06",
+      "specs": {
+        "power": "3W",
+        "dimensions": "Ø120 × 35 mm"
+      }
+    },
+    {
+      "id": "jls-bdf06-4w",
+      "model": "JLS-BDF06",
+      "specs": {
+        "power": "4W",
+        "dimensions": "Ø150 × 40 mm"
+      }
+    }
+  ],
+  "images": [
+    {
+      "key": "underwater-inground/img41",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 524,
+      "height": 437,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 334,
+          "path": "images/underwater-inground/img41-400.webp"
+        },
+        {
+          "w": 524,
+          "h": 437,
+          "path": "images/underwater-inground/img41-524.webp"
+        }
+      ]
+    },
+    {
+      "key": "underwater-inground/img42",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 501,
+      "height": 427,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 341,
+          "path": "images/underwater-inground/img42-400.webp"
+        },
+        {
+          "w": 501,
+          "h": 427,
+          "path": "images/underwater-inground/img42-501.webp"
+        }
+      ]
+    },
+    {
+      "key": "underwater-inground/img40",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 631,
+      "height": 427,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 271,
+          "path": "images/underwater-inground/img40-400.webp"
+        },
+        {
+          "w": 631,
+          "h": 427,
+          "path": "images/underwater-inground/img40-631.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p52",
+    "printed": "52"
+  }
+}

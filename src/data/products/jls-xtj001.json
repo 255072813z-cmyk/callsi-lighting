@@ -1,0 +1,129 @@
+{
+  "id": "jls-xtj001",
+  "brand": "CALLSI",
+  "section": "linear-facade-roof-tile",
+  "productType": "luminaire",
+  "name": "LED Linear Light",
+  "models": [
+    "JLS-XTJ001"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "power",
+      "label": "Power",
+      "value": "10W / 12W"
+    },
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "DC24V/DC48V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW/RGB/RGBW/1800-24000K"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off, DMX512"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "120°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / LUMILEDS / Taiwanese or Chinese brands (optional)"
+    },
+    {
+      "key": "dimensions",
+      "label": "Dimensions",
+      "value": "31 × 27 × 1000 mm"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP66"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium + textured glass"
+    }
+  ],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-xtj001",
+      "model": "JLS-XTJ001",
+      "specs": {}
+    }
+  ],
+  "images": [
+    {
+      "key": "linear-facade-roof-tile/img52",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 2332,
+      "height": 996,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 171,
+          "path": "images/linear-facade-roof-tile/img52-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 342,
+          "path": "images/linear-facade-roof-tile/img52-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 683,
+          "path": "images/linear-facade-roof-tile/img52-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "linear-facade-roof-tile/img53-disc-s1",
+      "role": "detail",
+      "presentation": "cutout",
+      "width": 1328,
+      "height": 1328,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 400,
+          "path": "images/linear-facade-roof-tile/img53-disc-s1-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 800,
+          "path": "images/linear-facade-roof-tile/img53-disc-s1-800.webp"
+        },
+        {
+          "w": 1328,
+          "h": 1328,
+          "path": "images/linear-facade-roof-tile/img53-disc-s1-1328.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p01",
+    "printed": "01"
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "id": "jls-plc24v-400w",
+  "brand": "CALLSI",
+  "section": "tunnel-highbay-control",
+  "productType": "power-supply",
+  "name": "Full-CCT Dimming Power Supply — Dimming & Colour-Tuning Series",
+  "models": [
+    "JLS-PLC24V-400W"
+  ],
+  "description": "The JLS-PLC24V-400W is a 400 W rainproof, constant-voltage, dual-colour LED dimming power supply for two-wire dual-colour luminaires. It accepts PLC, DMX512 and remote-control dimming and colour tuning, and can switch off, giving free adjustment of CCT from 1800K to 24000K and of brightness from 0 to 100%. Low standby power, high reliability and high efficiency come in a compact, all-aluminium rainproof housing with good heat dissipation and comprehensive protection — simplifying LED luminaire design and lowering cost for luminaire manufacturers. Compatible luminaires: two-wire dimming and colour-tuning wall washers, floodlights, linear lights, inground lights, LED strips, downlights and spotlights.",
+  "features": [
+    "Efficiency above 95%",
+    "Two-wire full-CCT dimming and colour tuning",
+    "Control signals: PLC, DMX512, remote control; standard network-cable signal interface",
+    "CCT adjustment 1800–24000K; brightness adjustment 0–100%",
+    "Scene modes: static, fade, jump, breathing",
+    "Standby power < 1 W",
+    "100% full-load burn-in tested",
+    "IP30 (rainproof)",
+    "Comprehensive protection: short circuit / overvoltage",
+    "Clean, distinctive overall design"
+  ],
+  "specs": [
+    {
+      "key": "recommendedVoltage",
+      "label": "Recommended operating voltage",
+      "value": "AC220V"
+    },
+    {
+      "key": "powerFactor",
+      "label": "Power factor (typ.)",
+      "value": "≥0.6"
+    },
+    {
+      "key": "inputVoltageRange",
+      "label": "Input voltage range",
+      "value": "AC185-265V"
+    },
+    {
+      "key": "inputCurrent",
+      "label": "Input current",
+      "value": "16A MAX"
+    },
+    {
+      "key": "efficiency",
+      "label": "Efficiency (typ.)",
+      "value": "95%"
+    },
+    {
+      "key": "maxInputPower",
+      "label": "Max. input power",
+      "value": "400W"
+    },
+    {
+      "key": "defaultCurrent",
+      "label": "Default current",
+      "value": "0.0A"
+    },
+    {
+      "key": "maxCaseTemp",
+      "label": "Max. case temperature",
+      "value": "85 °C"
+    },
+    {
+      "key": "thd",
+      "label": "THD (typ.)",
+      "value": "10%"
+    }
+  ],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-plc24v-400w",
+      "model": "JLS-PLC24V-400W",
+      "specs": {}
+    }
+  ],
+  "images": [
+    {
+      "key": "tunnel-highbay-control/img114",
+      "role": "product",
+      "presentation": "studio-frame",
+      "width": 392,
+      "height": 308,
+      "label": null,
+      "files": [
+        {
+          "w": 392,
+          "h": 308,
+          "path": "images/tunnel-highbay-control/img114-392.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img129",
+      "role": "cct-swatch",
+      "presentation": "studio-frame",
+      "width": 98,
+      "height": 270,
+      "label": "1800K",
+      "files": [
+        {
+          "w": 98,
+          "h": 270,
+          "path": "images/tunnel-highbay-control/img129-98.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img128",
+      "role": "cct-swatch",
+      "presentation": "studio-frame",
+      "width": 98,
+      "height": 270,
+      "label": "2200K",
+      "files": [
+        {
+          "w": 98,
+          "h": 270,
+          "path": "images/tunnel-highbay-control/img128-98.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img127",
+      "role": "cct-swatch",
+      "presentation": "studio-frame",
+      "width": 98,
+      "height": 270,
+      "label": "2700K",
+      "files": [
+        {
+          "w": 98,
+          "h": 270,
+          "path": "images/tunnel-highbay-control/img127-98.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img126",
+      "role": "cct-swatch",
+      "presentation": "studio-frame",
+      "width": 98,
+      "height": 270,
+      "label": "3000K",
+      "files": [
+        {
+          "w": 98,
+          "h": 270,
+          "path": "images/tunnel-highbay-control/img126-98.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img125",
+      "role": "cct-swatch",
+      "presentation": "studio-frame",
+      "width": 98,
+      "height": 268,
+      "label": "3500K",
+      "files": [
+        {
+          "w": 98,
+          "h": 268,
+          "path": "images/tunnel-highbay-control/img125-98.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img124",
+      "role": "cct-swatch",
+      "presentation": "studio-frame",
+      "width": 98,
+      "height": 268,
+      "label": "4000K",
+      "files": [
+        {
+          "w": 98,
+          "h": 268,
+          "path": "images/tunnel-highbay-control/img124-98.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img123",
+      "role": "cct-swatch",
+      "presentation": "studio-frame",
+      "width": 98,
+      "height": 268,
+      "label": "5700K",
+      "files": [
+        {
+          "w": 98,
+          "h": 268,
+          "path": "images/tunnel-highbay-control/img123-98.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img122",
+      "role": "cct-swatch",
+      "presentation": "studio-frame",
+      "width": 98,
+      "height": 268,
+      "label": "6500K",
+      "files": [
+        {
+          "w": 98,
+          "h": 268,
+          "path": "images/tunnel-highbay-control/img122-98.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img121",
+      "role": "cct-swatch",
+      "presentation": "studio-frame",
+      "width": 98,
+      "height": 268,
+      "label": "8000K",
+      "files": [
+        {
+          "w": 98,
+          "h": 268,
+          "path": "images/tunnel-highbay-control/img121-98.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img120",
+      "role": "cct-swatch",
+      "presentation": "studio-frame",
+      "width": 98,
+      "height": 268,
+      "label": "15000K",
+      "files": [
+        {
+          "w": 98,
+          "h": 268,
+          "path": "images/tunnel-highbay-control/img120-98.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img119",
+      "role": "cct-swatch",
+      "presentation": "studio-frame",
+      "width": 98,
+      "height": 268,
+      "label": "17000K",
+      "files": [
+        {
+          "w": 98,
+          "h": 268,
+          "path": "images/tunnel-highbay-control/img119-98.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img118",
+      "role": "cct-swatch",
+      "presentation": "studio-frame",
+      "width": 98,
+      "height": 268,
+      "label": "20000K",
+      "files": [
+        {
+          "w": 98,
+          "h": 268,
+          "path": "images/tunnel-highbay-control/img118-98.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img117",
+      "role": "cct-swatch",
+      "presentation": "studio-frame",
+      "width": 98,
+      "height": 268,
+      "label": "24000K",
+      "files": [
+        {
+          "w": 98,
+          "h": 268,
+          "path": "images/tunnel-highbay-control/img117-98.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p59",
+    "printed": "59"
+  }
+}

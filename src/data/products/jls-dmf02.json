@@ -1,0 +1,350 @@
+{
+  "id": "jls-dmf02",
+  "brand": "CALLSI",
+  "section": "underwater-inground",
+  "productType": "luminaire",
+  "name": "LED Inground Light",
+  "models": [
+    "JLS-DMF02"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "DC24V/AC220V"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "8/15/30/45/60°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / LUMILEDS / Taiwanese or Chinese brands (optional)"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP65"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium"
+    }
+  ],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-dmf02-1w",
+      "model": "JLS-DMF02",
+      "specs": {
+        "power": "1W",
+        "lightColour": "W/WW/1800-24000K",
+        "control": "On/Off",
+        "dimensions": "Ø65 × H80 mm",
+        "cutout": "Ø58 mm"
+      }
+    },
+    {
+      "id": "jls-dmf02-3w",
+      "model": "JLS-DMF02",
+      "specs": {
+        "power": "3W",
+        "lightColour": "W/WW/1800-24000K",
+        "control": "On/Off",
+        "dimensions": "Ø80 × H72 mm",
+        "cutout": "Ø75 mm"
+      }
+    },
+    {
+      "id": "jls-dmf02-3w-5w",
+      "model": "JLS-DMF02",
+      "specs": {
+        "power": "3W / 5W",
+        "lightColour": "W/WW/RGB/RGBW/1800-24000K",
+        "control": "On/Off, DMX512",
+        "dimensions": "Ø100 × H85 mm",
+        "cutout": "Ø95 mm"
+      }
+    },
+    {
+      "id": "jls-dmf02-5w-6w",
+      "model": "JLS-DMF02",
+      "specs": {
+        "power": "5W / 6W",
+        "lightColour": "W/WW/RGB/RGBW/1800-24000K",
+        "control": "On/Off, DMX512",
+        "dimensions": "Ø120 × H90 mm",
+        "cutout": "Ø115 mm"
+      }
+    },
+    {
+      "id": "jls-dmf02-6w-7w",
+      "model": "JLS-DMF02",
+      "specs": {
+        "power": "6W / 7W",
+        "lightColour": "W/WW/RGB/RGBW/1800-24000K",
+        "control": "On/Off, DMX512",
+        "dimensions": "Ø150 × H95 mm",
+        "cutout": "Ø125 mm"
+      }
+    },
+    {
+      "id": "jls-dmf02-9w-12w",
+      "model": "JLS-DMF02",
+      "specs": {
+        "power": "9W / 12W",
+        "lightColour": "W/WW/RGB/RGBW/1800-24000K",
+        "control": "On/Off, DMX512",
+        "dimensions": "Ø160 × H95 mm",
+        "cutout": "Ø145 mm"
+      }
+    },
+    {
+      "id": "jls-dmf02-15w",
+      "model": "JLS-DMF02",
+      "specs": {
+        "power": "15W",
+        "lightColour": "W/WW/RGB/RGBW/1800-24000K",
+        "control": "On/Off, DMX512",
+        "dimensions": "Ø180 × H90 mm",
+        "cutout": "Ø155 mm"
+      }
+    },
+    {
+      "id": "jls-dmf02-18w",
+      "model": "JLS-DMF02",
+      "specs": {
+        "power": "18W",
+        "lightColour": "W/WW/RGB/RGBW/1800-24000K",
+        "control": "On/Off, DMX512",
+        "dimensions": "Ø200 × H90 mm",
+        "cutout": "Ø185 mm"
+      }
+    },
+    {
+      "id": "jls-dmf02-24w",
+      "model": "JLS-DMF02",
+      "specs": {
+        "power": "24W",
+        "lightColour": "W/WW/RGB/RGBW/1800-24000K",
+        "control": "On/Off, DMX512",
+        "dimensions": "Ø220 × H90 mm",
+        "cutout": "Ø205 mm"
+      }
+    },
+    {
+      "id": "jls-dmf02-36w",
+      "model": "JLS-DMF02",
+      "specs": {
+        "power": "36W",
+        "lightColour": "W/WW/RGB/RGBW/1800-24000K",
+        "control": "On/Off, DMX512",
+        "dimensions": "Ø250 × H90 mm",
+        "cutout": "Ø240 mm"
+      }
+    },
+    {
+      "id": "jls-dmf02-48w",
+      "model": "JLS-DMF02",
+      "specs": {
+        "power": "48W",
+        "lightColour": "W/WW/RGB/RGBW/1800-24000K",
+        "control": "On/Off, DMX512",
+        "dimensions": "Ø300 × H90 mm",
+        "cutout": "Ø290 mm"
+      }
+    }
+  ],
+  "images": [
+    {
+      "key": "underwater-inground/img7",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 1439,
+      "height": 1052,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 292,
+          "path": "images/underwater-inground/img7-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 585,
+          "path": "images/underwater-inground/img7-800.webp"
+        },
+        {
+          "w": 1439,
+          "h": 1052,
+          "path": "images/underwater-inground/img7-1439.webp"
+        }
+      ]
+    },
+    {
+      "key": "underwater-inground/img35",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 1832,
+      "height": 1387,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 303,
+          "path": "images/underwater-inground/img35-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 606,
+          "path": "images/underwater-inground/img35-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1211,
+          "path": "images/underwater-inground/img35-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "underwater-inground/img8",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 1725,
+      "height": 1483,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 344,
+          "path": "images/underwater-inground/img8-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 688,
+          "path": "images/underwater-inground/img8-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1376,
+          "path": "images/underwater-inground/img8-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "underwater-inground/img34",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 2845,
+      "height": 2513,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 353,
+          "path": "images/underwater-inground/img34-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 707,
+          "path": "images/underwater-inground/img34-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1413,
+          "path": "images/underwater-inground/img34-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "underwater-inground/img5",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 1347,
+      "height": 1253,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 372,
+          "path": "images/underwater-inground/img5-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 744,
+          "path": "images/underwater-inground/img5-800.webp"
+        },
+        {
+          "w": 1347,
+          "h": 1253,
+          "path": "images/underwater-inground/img5-1347.webp"
+        }
+      ]
+    },
+    {
+      "key": "underwater-inground/img4",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 2049,
+      "height": 1990,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 388,
+          "path": "images/underwater-inground/img4-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 777,
+          "path": "images/underwater-inground/img4-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1554,
+          "path": "images/underwater-inground/img4-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "underwater-inground/img36",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 1265,
+      "height": 1378,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 436,
+          "path": "images/underwater-inground/img36-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 871,
+          "path": "images/underwater-inground/img36-800.webp"
+        },
+        {
+          "w": 1265,
+          "h": 1378,
+          "path": "images/underwater-inground/img36-1265.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p50",
+    "printed": "50"
+  }
+}

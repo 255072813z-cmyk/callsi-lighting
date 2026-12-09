@@ -1,0 +1,218 @@
+{
+  "id": "jls-tgf016",
+  "brand": "CALLSI",
+  "section": "chain-lights-floodlights",
+  "productType": "luminaire",
+  "name": "Square Floodlight",
+  "models": [
+    "JLS-TGF016"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "AC220V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "10/30/60/90°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / LUMILEDS / Taiwanese or Chinese brands (optional)"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP65"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium + glass"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "value": "Optional glare shield"
+    }
+  ],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-tgf016-300w-400w",
+      "model": "JLS-TGF016",
+      "specs": {
+        "power": "300W / 400W",
+        "dimensions": "394 × 372 × 163 mm"
+      }
+    },
+    {
+      "id": "jls-tgf016-500w-600w",
+      "model": "JLS-TGF016",
+      "specs": {
+        "power": "500W / 600W",
+        "dimensions": "515 × 372 × 163 mm"
+      }
+    },
+    {
+      "id": "jls-tgf016-800w-1000w",
+      "model": "JLS-TGF016",
+      "specs": {
+        "power": "800W / 1000W",
+        "dimensions": "576 × 473 × 163 mm"
+      }
+    }
+  ],
+  "images": [
+    {
+      "key": "chain-lights-floodlights/img49",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 2004,
+      "height": 1485,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 296,
+          "path": "images/chain-lights-floodlights/img49-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 593,
+          "path": "images/chain-lights-floodlights/img49-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1186,
+          "path": "images/chain-lights-floodlights/img49-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "chain-lights-floodlights/img64",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 3061,
+      "height": 3200,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 418,
+          "path": "images/chain-lights-floodlights/img64-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 836,
+          "path": "images/chain-lights-floodlights/img64-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1673,
+          "path": "images/chain-lights-floodlights/img64-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "chain-lights-floodlights/img135",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 2960,
+      "height": 2114,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 286,
+          "path": "images/chain-lights-floodlights/img135-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 571,
+          "path": "images/chain-lights-floodlights/img135-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1143,
+          "path": "images/chain-lights-floodlights/img135-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "chain-lights-floodlights/img136",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 3162,
+      "height": 2705,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 342,
+          "path": "images/chain-lights-floodlights/img136-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 684,
+          "path": "images/chain-lights-floodlights/img136-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1369,
+          "path": "images/chain-lights-floodlights/img136-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "chain-lights-floodlights/img137",
+      "role": "product",
+      "presentation": "studio-frame",
+      "width": 3200,
+      "height": 2763,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 345,
+          "path": "images/chain-lights-floodlights/img137-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 691,
+          "path": "images/chain-lights-floodlights/img137-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1382,
+          "path": "images/chain-lights-floodlights/img137-1600.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p33",
+    "printed": "33"
+  }
+}

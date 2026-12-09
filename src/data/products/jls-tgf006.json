@@ -1,0 +1,195 @@
+{
+  "id": "jls-tgf006",
+  "brand": "CALLSI",
+  "section": "chain-lights-floodlights",
+  "productType": "luminaire",
+  "name": "Watermelon-Style Floodlight",
+  "models": [
+    "JLS-TGF006"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "DC24V/AC220V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW/RGB/RGBW/1800-24000K"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off, DMX512"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "8/15/30/45/60°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / LUMILEDS / Taiwanese or Chinese brands (optional)"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP66"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium + glass"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "value": "Optional glare shield and ground spike"
+    }
+  ],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-tgf006-3w-6w",
+      "model": "JLS-TGF006",
+      "specs": {
+        "power": "3W / 6W",
+        "dimensions": "Ø100 × 160 mm"
+      }
+    },
+    {
+      "id": "jls-tgf006-12w-18w",
+      "model": "JLS-TGF006",
+      "specs": {
+        "power": "12W / 18W",
+        "dimensions": "Ø130 × 180 mm"
+      }
+    },
+    {
+      "id": "jls-tgf006-24w-36w",
+      "model": "JLS-TGF006",
+      "specs": {
+        "power": "24W / 36W",
+        "dimensions": "Ø160 × 200 mm"
+      }
+    },
+    {
+      "id": "jls-tgf006-36w-48w",
+      "model": "JLS-TGF006",
+      "specs": {
+        "power": "36W / 48W",
+        "dimensions": "Ø190 × 230 mm"
+      }
+    },
+    {
+      "id": "jls-tgf006-48w-54w",
+      "model": "JLS-TGF006",
+      "specs": {
+        "power": "48W / 54W",
+        "dimensions": "Ø230 × 260 mm"
+      }
+    },
+    {
+      "id": "jls-tgf006-72w-100w",
+      "model": "JLS-TGF006",
+      "specs": {
+        "power": "72W / 100W",
+        "dimensions": "Ø290 × 425 mm"
+      }
+    },
+    {
+      "id": "jls-tgf006-120w-150w",
+      "model": "JLS-TGF006",
+      "specs": {
+        "power": "120W / 150W",
+        "dimensions": "Ø290 × 425 mm"
+      }
+    }
+  ],
+  "images": [
+    {
+      "key": "chain-lights-floodlights/img42",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 923,
+      "height": 1157,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 501,
+          "path": "images/chain-lights-floodlights/img42-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 1003,
+          "path": "images/chain-lights-floodlights/img42-800.webp"
+        },
+        {
+          "w": 923,
+          "h": 1157,
+          "path": "images/chain-lights-floodlights/img42-923.webp"
+        }
+      ]
+    },
+    {
+      "key": "chain-lights-floodlights/img48",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 372,
+      "height": 502,
+      "label": null,
+      "files": [
+        {
+          "w": 372,
+          "h": 502,
+          "path": "images/chain-lights-floodlights/img48-372.webp"
+        }
+      ]
+    },
+    {
+      "key": "chain-lights-floodlights/img47",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 326,
+      "height": 441,
+      "label": null,
+      "files": [
+        {
+          "w": 326,
+          "h": 441,
+          "path": "images/chain-lights-floodlights/img47-326.webp"
+        }
+      ]
+    },
+    {
+      "key": "chain-lights-floodlights/img46",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 330,
+      "height": 453,
+      "label": null,
+      "files": [
+        {
+          "w": 330,
+          "h": 453,
+          "path": "images/chain-lights-floodlights/img46-330.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p27",
+    "printed": "27"
+  }
+}

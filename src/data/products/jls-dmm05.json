@@ -1,0 +1,157 @@
+{
+  "id": "jls-dmm05",
+  "brand": "CALLSI",
+  "section": "underwater-inground",
+  "productType": "luminaire",
+  "name": "LED Linear Inground Light",
+  "models": [
+    "JLS-DMM05"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "DC24V/AC220V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW/RGB/RGBW/1800-24000K"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off, DMX512"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "8/15/30/45/60°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / LUMILEDS / Taiwanese or Chinese brands (optional)"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP65"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "value": "Custom sizes available; adjustable-angle version also available"
+    }
+  ],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-dmm05-18w-24w",
+      "model": "JLS-DMM05",
+      "specs": {
+        "power": "18W / 24W",
+        "dimensions": "L1000 × W90 × 75 mm",
+        "cutout": "990 × 80 mm"
+      }
+    },
+    {
+      "id": "jls-dmm05-36w-48w",
+      "model": "JLS-DMM05",
+      "specs": {
+        "power": "36W / 48W",
+        "dimensions": "L1000 × W120 × 80 mm",
+        "cutout": "990 × 110 mm"
+      }
+    }
+  ],
+  "images": [
+    {
+      "key": "underwater-inground/img39",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 2486,
+      "height": 1011,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 163,
+          "path": "images/underwater-inground/img39-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 325,
+          "path": "images/underwater-inground/img39-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 651,
+          "path": "images/underwater-inground/img39-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "underwater-inground/img37",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 1528,
+      "height": 732,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 192,
+          "path": "images/underwater-inground/img37-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 383,
+          "path": "images/underwater-inground/img37-800.webp"
+        },
+        {
+          "w": 1528,
+          "h": 732,
+          "path": "images/underwater-inground/img37-1528.webp"
+        }
+      ]
+    },
+    {
+      "key": "underwater-inground/img38",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 539,
+      "height": 349,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 259,
+          "path": "images/underwater-inground/img38-400.webp"
+        },
+        {
+          "w": 539,
+          "h": 349,
+          "path": "images/underwater-inground/img38-539.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p52",
+    "printed": "52"
+  }
+}

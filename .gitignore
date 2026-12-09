@@ -1,0 +1,45 @@
+# --- Raw & processed media: NEVER in git (served from S3-compatible storage) ---
+raw-assets/
+processed-assets/
+# audit / review output (catalogue crops, Chinese source text): local only
+reports/
+*.cdr
+*.pdf
+*.dwg
+*.dxf
+*.ies
+*.ldt
+*.glb
+*.gltf
+*.step
+*.stp
+*.skp
+*.3ds
+*.fbx
+*.zip
+*.rar
+*.7z
+*.psd
+*.tif
+*.tiff
+
+# --- Local tooling ---
+.claude/
+.venv/
+.cache/
+__pycache__/
+*.pyc
+.asset-manifest*.json
+
+# --- Next.js ---
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# --- Env & OS ---
+.env
+.env.*
+!.env.example
+.DS_Store

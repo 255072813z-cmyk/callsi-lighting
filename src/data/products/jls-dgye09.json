@@ -1,0 +1,134 @@
+{
+  "id": "jls-dgye09",
+  "brand": "CALLSI",
+  "section": "pixel-dots",
+  "productType": "luminaire",
+  "name": "Square Secondary-Encapsulated Pixel Dot Light",
+  "models": [
+    "JLS-DGYE09"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "power",
+      "label": "Power",
+      "value": "1.5W"
+    },
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "DC24V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW/RGB/RGBW"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off, DMX512"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "120°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "Taiwanese or Chinese brands (optional)"
+    },
+    {
+      "key": "dimensions",
+      "label": "Dimensions",
+      "value": "40 × 50 mm"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP65"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "PC"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "value": "Optional aluminium channel"
+    }
+  ],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-dgye09",
+      "model": "JLS-DGYE09",
+      "specs": {}
+    }
+  ],
+  "images": [
+    {
+      "key": "pixel-dots/img19",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 2451,
+      "height": 1451,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 237,
+          "path": "images/pixel-dots/img19-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 474,
+          "path": "images/pixel-dots/img19-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 947,
+          "path": "images/pixel-dots/img19-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "pixel-dots/img19-disc-s2",
+      "role": "detail",
+      "presentation": "cutout",
+      "width": 1451,
+      "height": 1451,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 400,
+          "path": "images/pixel-dots/img19-disc-s2-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 800,
+          "path": "images/pixel-dots/img19-disc-s2-800.webp"
+        },
+        {
+          "w": 1451,
+          "h": 1451,
+          "path": "images/pixel-dots/img19-disc-s2-1451.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p45",
+    "printed": "45"
+  }
+}

@@ -1,0 +1,182 @@
+{
+  "id": "jls-xt2223a48",
+  "brand": "CALLSI",
+  "section": "linear-facade-roof-tile",
+  "productType": "luminaire",
+  "name": "LED Linear Light",
+  "models": [
+    "JLS-XT2223A48"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "power",
+      "label": "Power",
+      "value": "10W / 12W"
+    },
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "DC24V/DC48V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW/RGB/RGBW/1800-24000K"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off, DMX512"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "60*120/120°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / LUMILEDS / Taiwanese or Chinese brands (optional)"
+    },
+    {
+      "key": "dimensions",
+      "label": "Dimensions",
+      "value": "22 × 23 × 1000 mm"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP65"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "value": "Optional flat clip or adjustable-angle bracket"
+    }
+  ],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-xt2223a48",
+      "model": "JLS-XT2223A48",
+      "specs": {}
+    }
+  ],
+  "images": [
+    {
+      "key": "linear-facade-roof-tile/img42",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 3098,
+      "height": 1032,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 133,
+          "path": "images/linear-facade-roof-tile/img42-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 266,
+          "path": "images/linear-facade-roof-tile/img42-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 533,
+          "path": "images/linear-facade-roof-tile/img42-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "linear-facade-roof-tile/img41",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 3126,
+      "height": 941,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 120,
+          "path": "images/linear-facade-roof-tile/img41-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 241,
+          "path": "images/linear-facade-roof-tile/img41-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 482,
+          "path": "images/linear-facade-roof-tile/img41-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "linear-facade-roof-tile/img40-disc-s2",
+      "role": "detail",
+      "presentation": "cutout",
+      "width": 848,
+      "height": 848,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 400,
+          "path": "images/linear-facade-roof-tile/img40-disc-s2-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 800,
+          "path": "images/linear-facade-roof-tile/img40-disc-s2-800.webp"
+        }
+      ]
+    },
+    {
+      "key": "linear-facade-roof-tile/img39-disc-s2",
+      "role": "detail",
+      "presentation": "cutout",
+      "width": 1002,
+      "height": 1002,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 400,
+          "path": "images/linear-facade-roof-tile/img39-disc-s2-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 800,
+          "path": "images/linear-facade-roof-tile/img39-disc-s2-800.webp"
+        },
+        {
+          "w": 1002,
+          "h": 1002,
+          "path": "images/linear-facade-roof-tile/img39-disc-s2-1002.webp"
+        }
+      ]
+    }
+  ],
+  "patent": {
+    "label": "Design patent",
+    "number": "ZL 2021 3 0705892.6"
+  },
+  "catalogPage": {
+    "pageId": "p03",
+    "printed": "03"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "id": "jls-bsf001",
+  "brand": "CALLSI",
+  "section": "window-tree-wall-lights",
+  "productType": "luminaire",
+  "name": "LED Tree & Column Hugger Light",
+  "models": [
+    "JLS-BSF001"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "power",
+      "label": "Power",
+      "value": "3W / 6W / 9W"
+    },
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "DC24V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW/RGB/RGBW/1800-24000K"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off, DMX512"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "8/15/30/45/60°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / Chinese brands (optional)"
+    },
+    {
+      "key": "moduleSize",
+      "label": "Module size",
+      "value": "L96 × W45 × H85 mm"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP65"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "value": "Optional: segments join without limit"
+    }
+  ],
+  "powerOptions": [
+    "3W",
+    "6W",
+    "9W"
+  ],
+  "variants": [
+    {
+      "id": "jls-bsf001",
+      "model": "JLS-BSF001",
+      "specs": {}
+    }
+  ],
+  "images": [
+    {
+      "key": "window-tree-wall-lights/img102",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 1874,
+      "height": 1602,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 342,
+          "path": "images/window-tree-wall-lights/img102-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 684,
+          "path": "images/window-tree-wall-lights/img102-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1368,
+          "path": "images/window-tree-wall-lights/img102-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "window-tree-wall-lights/img106",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 2275,
+      "height": 1862,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 327,
+          "path": "images/window-tree-wall-lights/img106-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 655,
+          "path": "images/window-tree-wall-lights/img106-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1310,
+          "path": "images/window-tree-wall-lights/img106-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "window-tree-wall-lights/img105",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 2233,
+      "height": 1373,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 246,
+          "path": "images/window-tree-wall-lights/img105-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 492,
+          "path": "images/window-tree-wall-lights/img105-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 984,
+          "path": "images/window-tree-wall-lights/img105-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "window-tree-wall-lights/img104",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 2192,
+      "height": 2476,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 452,
+          "path": "images/window-tree-wall-lights/img104-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 904,
+          "path": "images/window-tree-wall-lights/img104-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1807,
+          "path": "images/window-tree-wall-lights/img104-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "window-tree-wall-lights/img103",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 3024,
+      "height": 2132,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 282,
+          "path": "images/window-tree-wall-lights/img103-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 564,
+          "path": "images/window-tree-wall-lights/img103-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1128,
+          "path": "images/window-tree-wall-lights/img103-1600.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p39",
+    "printed": "39"
+  }
+}

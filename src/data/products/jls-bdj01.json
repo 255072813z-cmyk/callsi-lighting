@@ -1,0 +1,132 @@
+{
+  "id": "jls-bdj01",
+  "brand": "CALLSI",
+  "section": "window-tree-wall-lights",
+  "productType": "luminaire",
+  "name": "LED Square Wall Light",
+  "models": [
+    "JLS-BDJ01"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "power",
+      "label": "Power",
+      "value": "9W / 18W"
+    },
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "AC220V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW/RGB/RGBW/1800-24000K"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "8/15/30/45/60°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / LUMILEDS / Taiwanese or Chinese brands (optional)"
+    },
+    {
+      "key": "dimensions",
+      "label": "Dimensions",
+      "value": "95 × 95 mm"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP65"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "value": "Optional pipe-clamp bracket"
+    }
+  ],
+  "powerOptions": [
+    "9W",
+    "18W"
+  ],
+  "variants": [
+    {
+      "id": "jls-bdj01",
+      "model": "JLS-BDJ01",
+      "specs": {}
+    }
+  ],
+  "images": [
+    {
+      "key": "window-tree-wall-lights/img82",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 1377,
+      "height": 1514,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 440,
+          "path": "images/window-tree-wall-lights/img82-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 880,
+          "path": "images/window-tree-wall-lights/img82-800.webp"
+        },
+        {
+          "w": 1377,
+          "h": 1514,
+          "path": "images/window-tree-wall-lights/img82-1377.webp"
+        }
+      ]
+    },
+    {
+      "key": "window-tree-wall-lights/img87-disc-s3",
+      "role": "detail",
+      "presentation": "cutout",
+      "width": 884,
+      "height": 884,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 400,
+          "path": "images/window-tree-wall-lights/img87-disc-s3-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 800,
+          "path": "images/window-tree-wall-lights/img87-disc-s3-800.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p41",
+    "printed": "41"
+  }
+}

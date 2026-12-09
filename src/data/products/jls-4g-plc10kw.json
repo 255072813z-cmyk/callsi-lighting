@@ -1,0 +1,61 @@
+{
+  "id": "jls-4g-plc10kw",
+  "brand": "CALLSI",
+  "section": "tunnel-highbay-control",
+  "productType": "controller",
+  "name": "4G Remote Control System — PLC Dual-Colour Series",
+  "models": [
+    "JLS-4G-PLC10KW"
+  ],
+  "description": "The JLS-4G-PLC10KW is a smart controller that changes the colour of two-wire luminaires in sync over the mains power line — no separate signal cabling is needed. It provides brightness and CCT adjustment, synchronised colour changes and whole-circuit control, with 10 selectable scenes and custom programme editing. Installation and commissioning are simple. GPS clock synchronisation and 4G remote scene programming are supported, and an external remote-operation system can be connected for app-based remote control. For outdoor, urban and landscape lighting projects.",
+  "features": [
+    "Stepless brightness and CCT adjustment",
+    "Brightness and CCT settings retained",
+    "Fade, jump and fade + jump effects, with custom effect programming",
+    "Remote control from a mobile app over 4G",
+    "Synchronised control of multiple devices",
+    "Scheduling across multiple time slots and scenes",
+    "Output short-circuit protection",
+    "10 independently configurable scenes",
+    "Signal unaffected by distance or installation environment — stable and reliable",
+    "Large 7-inch touchscreen",
+    "Connects to an RS485 control terminal",
+    "Whole-system synchronised changes"
+  ],
+  "specs": [],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-4g-plc10kw",
+      "model": "JLS-4G-PLC10KW",
+      "specs": {}
+    }
+  ],
+  "images": [
+    {
+      "key": "tunnel-highbay-control/img116",
+      "role": "product",
+      "presentation": "studio-frame",
+      "width": 647,
+      "height": 550,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 340,
+          "path": "images/tunnel-highbay-control/img116-400.webp"
+        },
+        {
+          "w": 647,
+          "h": 550,
+          "path": "images/tunnel-highbay-control/img116-647.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p60",
+    "printed": "60"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "id": "jls-xtl002",
+  "brand": "CALLSI",
+  "section": "linear-facade-roof-tile",
+  "productType": "luminaire",
+  "name": "LED Linear Light",
+  "models": [
+    "JLS-XTL002"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "power",
+      "label": "Power",
+      "value": "10W / 12W"
+    },
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "DC24V/DC48V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW/RGB/RGBW/1800-24000K"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off, DMX512"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "120°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / LUMILEDS / Taiwanese or Chinese brands (optional)"
+    },
+    {
+      "key": "dimensions",
+      "label": "Dimensions",
+      "value": "28 × 30 × 1000 mm"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP65"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium + glass"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "value": "Optional flat clip or adjustable-angle bracket"
+    }
+  ],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-xtl002",
+      "model": "JLS-XTL002",
+      "specs": {}
+    }
+  ],
+  "images": [
+    {
+      "key": "linear-facade-roof-tile/img63",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 1052,
+      "height": 540,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 205,
+          "path": "images/linear-facade-roof-tile/img63-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 411,
+          "path": "images/linear-facade-roof-tile/img63-800.webp"
+        },
+        {
+          "w": 1052,
+          "h": 540,
+          "path": "images/linear-facade-roof-tile/img63-1052.webp"
+        }
+      ]
+    },
+    {
+      "key": "linear-facade-roof-tile/img64-disc-s2",
+      "role": "detail",
+      "presentation": "cutout",
+      "width": 430,
+      "height": 430,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 400,
+          "path": "images/linear-facade-roof-tile/img64-disc-s2-400.webp"
+        }
+      ]
+    },
+    {
+      "key": "linear-facade-roof-tile/img58",
+      "role": "dimension-drawing",
+      "presentation": "studio-frame",
+      "width": 352,
+      "height": 378,
+      "label": null,
+      "files": [
+        {
+          "w": 352,
+          "h": 378,
+          "path": "images/linear-facade-roof-tile/img58-352.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p04",
+    "printed": "04"
+  }
+}

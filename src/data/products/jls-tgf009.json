@@ -1,0 +1,151 @@
+{
+  "id": "jls-tgf009",
+  "brand": "CALLSI",
+  "section": "chain-lights-floodlights",
+  "productType": "luminaire",
+  "name": "Cube-Style Floodlight",
+  "models": [
+    "JLS-TGF009"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "DC24V/AC220V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW/RGB/RGBW"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off, DMX512"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "3/5/10/15/30°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / Chinese brands (optional)"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP65"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium + PC"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "value": "Optional glare shield; segments join without limit"
+    }
+  ],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-tgf009-27w",
+      "model": "JLS-TGF009",
+      "specs": {
+        "power": "27W",
+        "dimensions": "135 × 135 × 75 mm"
+      }
+    },
+    {
+      "id": "jls-tgf009-27w-2",
+      "model": "JLS-TGF009",
+      "specs": {
+        "power": "27W*2",
+        "dimensions": "270 × 135 × 75 mm"
+      }
+    },
+    {
+      "id": "jls-tgf009-27w-3",
+      "model": "JLS-TGF009",
+      "specs": {
+        "power": "27W*3",
+        "dimensions": "405 × 135 × 75 mm"
+      }
+    },
+    {
+      "id": "jls-tgf009-27w-4",
+      "model": "JLS-TGF009",
+      "specs": {
+        "power": "27W*4",
+        "dimensions": "540 × 135 × 75 mm"
+      }
+    }
+  ],
+  "images": [
+    {
+      "key": "chain-lights-floodlights/img45",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 1155,
+      "height": 866,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 300,
+          "path": "images/chain-lights-floodlights/img45-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 600,
+          "path": "images/chain-lights-floodlights/img45-800.webp"
+        },
+        {
+          "w": 1155,
+          "h": 866,
+          "path": "images/chain-lights-floodlights/img45-1155.webp"
+        }
+      ]
+    },
+    {
+      "key": "chain-lights-floodlights/img6",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 2048,
+      "height": 2201,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 430,
+          "path": "images/chain-lights-floodlights/img6-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 860,
+          "path": "images/chain-lights-floodlights/img6-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1720,
+          "path": "images/chain-lights-floodlights/img6-1600.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p28",
+    "printed": "28"
+  }
+}

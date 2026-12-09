@@ -1,0 +1,69 @@
+{
+  "_about": "Company facts for the site, translated from the catalogue's company-profile and back-cover text (CorelDRAW file 0a). Nothing here may be added from elsewhere. Left out on purpose: the honours list, 'dozens of patents', the CCC/EMC/FCC marks, 'lifetime maintenance', and a sentence naming another company — see reports/source/site-source.md.",
+  "brand": "CALLSI",
+  "siteName": "CALLSI Lighting",
+  "slogan": "Quality earns trust. Service builds the brand.",
+  "summary": "LED architectural and landscape lighting — linear lights, wall washers, floodlights, pixel dots, underwater and inground lights, tunnel and high bay lights — designed, developed and manufactured in Guzhen, Zhongshan, China.",
+  "facts": [
+    {
+      "value": "2014",
+      "label": "Founded"
+    },
+    {
+      "value": "200+",
+      "label": "Employees"
+    },
+    {
+      "value": "2,000 m²",
+      "label": "Factory floor area"
+    },
+    {
+      "value": "2,000,000",
+      "label": "Pieces produced per year"
+    }
+  ],
+  "certifications": [
+    "CE",
+    "RoHS",
+    "ETL",
+    "ISO 9001"
+  ],
+  "warranty": "2–3 years",
+  "about": [
+    "Founded in June 2014 and owner of the CALLSI brand, the company combines design, R&D, production, sales and service under one roof.",
+    "It employs more than 200 people, including an R&D team of 20. The factory covers 2,000 m² and produces 2,000,000 pieces a year. It is located in Guzhen, Zhongshan — known in China as the capital of lighting.",
+    "Products are certified to CE, RoHS and ETL, and production follows an ISO 9001 quality management system.",
+    "The core business is LED lighting and LED architectural lighting. Typical applications are commercial, office, residential, road and industrial-site lighting, as well as signage, bridges, building facades, parks and public squares."
+  ],
+  "pillars": [
+    {
+      "title": "Customer service",
+      "text": "Before sale, a detailed technical lighting proposal; during the project, installation guidance and training; after sale, warranty service for product faults. Products carry a 2–3 year quality guarantee, with free training and installation drawings."
+    },
+    {
+      "title": "R&D",
+      "text": "A complete R&D and industrial-design system built in cooperation with universities, with strong driver-circuit design, original housing design, continuous quality improvement and fast response to market needs."
+    },
+    {
+      "title": "Quality",
+      "text": "Every step — from raw-material purchasing to production, assembly and testing — follows an ISO 9001 quality-control process. Testing covers ingress protection, anti-glare, high and low temperature and heavy-metal content."
+    }
+  ],
+  "contact": {
+    "phone": "+86 760 2379 7899",
+    "phoneDisplay": "+86 (0)760 2379 7899",
+    "website": "www.callsi.cn",
+    "office": "32F, Huayi Plaza, Guzhen Town, Zhongshan, Guangdong, China",
+    "factory": "Fumin Industrial Zone, Cao'er, Guzhen Town, Zhongshan, Guangdong, China",
+    "wechatQr": [
+      {
+        "key": "company-profile/img144",
+        "label": "WeChat consultation"
+      },
+      {
+        "key": "company-profile/img143",
+        "label": "WeChat consultation"
+      }
+    ]
+  }
+}

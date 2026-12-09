@@ -1,0 +1,163 @@
+{
+  "id": "jls-gkl002",
+  "brand": "CALLSI",
+  "section": "tunnel-highbay-control",
+  "productType": "luminaire",
+  "name": "LED High Bay Light",
+  "models": [
+    "JLS-GKL002"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "AC220V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "45/60°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / LUMILEDS / Taiwanese or Chinese brands (optional)"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP65"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium + glass"
+    }
+  ],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-gkl002-800w",
+      "model": "JLS-GKL002",
+      "specs": {
+        "power": "800W",
+        "dimensions": "482 × 630 mm"
+      }
+    },
+    {
+      "id": "jls-gkl002-1000w",
+      "model": "JLS-GKL002",
+      "specs": {
+        "power": "1000W",
+        "dimensions": "558 × 630 mm"
+      }
+    },
+    {
+      "id": "jls-gkl002-1500w",
+      "model": "JLS-GKL002",
+      "specs": {
+        "power": "1500W",
+        "dimensions": "653 × 630 mm"
+      }
+    }
+  ],
+  "images": [
+    {
+      "key": "tunnel-highbay-control/img91",
+      "role": "product",
+      "presentation": "studio-frame",
+      "width": 1600,
+      "height": 1600,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 400,
+          "path": "images/tunnel-highbay-control/img91-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 800,
+          "path": "images/tunnel-highbay-control/img91-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1600,
+          "path": "images/tunnel-highbay-control/img91-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img92",
+      "role": "product",
+      "presentation": "studio-frame",
+      "width": 1600,
+      "height": 1600,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 400,
+          "path": "images/tunnel-highbay-control/img92-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 800,
+          "path": "images/tunnel-highbay-control/img92-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1600,
+          "path": "images/tunnel-highbay-control/img92-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img90",
+      "role": "product",
+      "presentation": "studio-frame",
+      "width": 1600,
+      "height": 1600,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 400,
+          "path": "images/tunnel-highbay-control/img90-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 800,
+          "path": "images/tunnel-highbay-control/img90-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1600,
+          "path": "images/tunnel-highbay-control/img90-1600.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p57",
+    "printed": "57"
+  }
+}

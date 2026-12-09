@@ -1,0 +1,24 @@
+{
+ "company-profile/img144": {
+  "width": 370,
+  "height": 370,
+  "files": [
+   {
+    "w": 370,
+    "h": 370,
+    "path": "images/company-profile/img144-370.webp"
+   }
+  ]
+ },
+ "company-profile/img143": {
+  "width": 370,
+  "height": 370,
+  "files": [
+   {
+    "w": 370,
+    "h": 370,
+    "path": "images/company-profile/img143-370.webp"
+   }
+  ]
+ }
+}

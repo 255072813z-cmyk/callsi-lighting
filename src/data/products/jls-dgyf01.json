@@ -1,0 +1,129 @@
+{
+  "id": "jls-dgyf01",
+  "brand": "CALLSI",
+  "section": "pixel-dots",
+  "productType": "luminaire",
+  "name": "LED Pixel Dot Light",
+  "models": [
+    "JLS-DGYF01"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "power",
+      "label": "Power",
+      "value": "3W"
+    },
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "DC24V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW/RGB/RGBW"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off, DMX512"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "120°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "Taiwanese or Chinese brands (optional)"
+    },
+    {
+      "key": "dimensions",
+      "label": "Dimensions",
+      "value": "100 × 100 mm"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP65"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium + PC"
+    }
+  ],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-dgyf01",
+      "model": "JLS-DGYF01",
+      "specs": {}
+    }
+  ],
+  "images": [
+    {
+      "key": "pixel-dots/img5",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 2173,
+      "height": 1834,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 338,
+          "path": "images/pixel-dots/img5-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 675,
+          "path": "images/pixel-dots/img5-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1350,
+          "path": "images/pixel-dots/img5-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "pixel-dots/img4",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 1604,
+      "height": 688,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 172,
+          "path": "images/pixel-dots/img4-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 343,
+          "path": "images/pixel-dots/img4-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 686,
+          "path": "images/pixel-dots/img4-1600.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p46",
+    "printed": "46"
+  }
+}

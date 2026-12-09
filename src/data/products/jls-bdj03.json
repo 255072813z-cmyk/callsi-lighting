@@ -1,0 +1,137 @@
+{
+  "id": "jls-bdj03",
+  "brand": "CALLSI",
+  "section": "window-tree-wall-lights",
+  "productType": "luminaire",
+  "name": "LED Small Wall Light",
+  "models": [
+    "JLS-BDJ03"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "power",
+      "label": "Power",
+      "value": "4W / 6W"
+    },
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "AC220V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "15/30/45/60°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / Chinese brands (optional)"
+    },
+    {
+      "key": "dimensions",
+      "label": "Dimensions",
+      "value": "95 × 95 mm"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP65"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium"
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "value": "Optional pipe-clamp bracket"
+    }
+  ],
+  "powerOptions": [
+    "4W",
+    "6W"
+  ],
+  "variants": [
+    {
+      "id": "jls-bdj03",
+      "model": "JLS-BDJ03",
+      "specs": {}
+    }
+  ],
+  "images": [
+    {
+      "key": "window-tree-wall-lights/img84",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 1347,
+      "height": 1328,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 394,
+          "path": "images/window-tree-wall-lights/img84-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 789,
+          "path": "images/window-tree-wall-lights/img84-800.webp"
+        },
+        {
+          "w": 1347,
+          "h": 1328,
+          "path": "images/window-tree-wall-lights/img84-1347.webp"
+        }
+      ]
+    },
+    {
+      "key": "window-tree-wall-lights/img85",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 994,
+      "height": 1093,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 440,
+          "path": "images/window-tree-wall-lights/img85-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 880,
+          "path": "images/window-tree-wall-lights/img85-800.webp"
+        },
+        {
+          "w": 994,
+          "h": 1093,
+          "path": "images/window-tree-wall-lights/img85-994.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p42",
+    "printed": "42"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "id": "jls-bdj02",
+  "brand": "CALLSI",
+  "section": "window-tree-wall-lights",
+  "productType": "luminaire",
+  "name": "LED Two-Way Wall Light",
+  "models": [
+    "JLS-BDJ02"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "AC220V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "8/15/30/45/60°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / Chinese brands (optional)"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP65"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium"
+    }
+  ],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-bdj02-6w-2-12w-2",
+      "model": "JLS-BDJ02",
+      "specs": {
+        "power": "6W*2 / 12W*2",
+        "dimensions": "Ø95 × 209 mm"
+      }
+    },
+    {
+      "id": "jls-bdj02-12w-2-18w-2",
+      "model": "JLS-BDJ02",
+      "specs": {
+        "power": "12W*2 / 18W*2",
+        "dimensions": "Ø130 × 267 mm"
+      }
+    }
+  ],
+  "images": [
+    {
+      "key": "window-tree-wall-lights/img83",
+      "role": "product",
+      "presentation": "cutout",
+      "width": 2450,
+      "height": 2002,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 327,
+          "path": "images/window-tree-wall-lights/img83-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 654,
+          "path": "images/window-tree-wall-lights/img83-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1307,
+          "path": "images/window-tree-wall-lights/img83-1600.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p42",
+    "printed": "42"
+  }
+}

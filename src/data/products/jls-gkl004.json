@@ -1,0 +1,163 @@
+{
+  "id": "jls-gkl004",
+  "brand": "CALLSI",
+  "section": "tunnel-highbay-control",
+  "productType": "luminaire",
+  "name": "LED Projector Light",
+  "models": [
+    "JLS-GKL004"
+  ],
+  "description": null,
+  "features": [],
+  "specs": [
+    {
+      "key": "voltage",
+      "label": "Voltage",
+      "value": "AC220V"
+    },
+    {
+      "key": "lightColour",
+      "label": "Light colour / CCT",
+      "value": "W/WW/RGB/RGBW"
+    },
+    {
+      "key": "control",
+      "label": "Control",
+      "value": "On/Off, DMX512"
+    },
+    {
+      "key": "operatingTemp",
+      "label": "Operating temperature",
+      "value": "-30 °C to +50 °C"
+    },
+    {
+      "key": "beamAngle",
+      "label": "Beam angle",
+      "value": "10/20/30/60°"
+    },
+    {
+      "key": "ledChips",
+      "label": "LED chips",
+      "value": "CREE / OSRAM / LUMILEDS / Taiwanese or Chinese brands (optional)"
+    },
+    {
+      "key": "ipRating",
+      "label": "IP rating",
+      "value": "IP65"
+    },
+    {
+      "key": "material",
+      "label": "Material",
+      "value": "Aluminium + glass"
+    }
+  ],
+  "powerOptions": null,
+  "variants": [
+    {
+      "id": "jls-gkl004-300-400w",
+      "model": "JLS-GKL004",
+      "specs": {
+        "power": "300 / 400W",
+        "dimensions": "469 × 469 × 191 mm"
+      }
+    },
+    {
+      "id": "jls-gkl004-500-600w",
+      "model": "JLS-GKL004",
+      "specs": {
+        "power": "500 / 600W",
+        "dimensions": "553 × 553 × 191 mm"
+      }
+    },
+    {
+      "id": "jls-gkl004-1000w",
+      "model": "JLS-GKL004",
+      "specs": {
+        "power": "1000W",
+        "dimensions": "648 × 620 × 200 mm"
+      }
+    }
+  ],
+  "images": [
+    {
+      "key": "tunnel-highbay-control/img107",
+      "role": "product",
+      "presentation": "studio-frame",
+      "width": 1240,
+      "height": 1151,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 371,
+          "path": "images/tunnel-highbay-control/img107-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 743,
+          "path": "images/tunnel-highbay-control/img107-800.webp"
+        },
+        {
+          "w": 1240,
+          "h": 1151,
+          "path": "images/tunnel-highbay-control/img107-1240.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img106",
+      "role": "product",
+      "presentation": "studio-frame",
+      "width": 1600,
+      "height": 1600,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 400,
+          "path": "images/tunnel-highbay-control/img106-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 800,
+          "path": "images/tunnel-highbay-control/img106-800.webp"
+        },
+        {
+          "w": 1600,
+          "h": 1600,
+          "path": "images/tunnel-highbay-control/img106-1600.webp"
+        }
+      ]
+    },
+    {
+      "key": "tunnel-highbay-control/img110",
+      "role": "product",
+      "presentation": "studio-frame",
+      "width": 1303,
+      "height": 1158,
+      "label": null,
+      "files": [
+        {
+          "w": 400,
+          "h": 355,
+          "path": "images/tunnel-highbay-control/img110-400.webp"
+        },
+        {
+          "w": 800,
+          "h": 711,
+          "path": "images/tunnel-highbay-control/img110-800.webp"
+        },
+        {
+          "w": 1303,
+          "h": 1158,
+          "path": "images/tunnel-highbay-control/img110-1303.webp"
+        }
+      ]
+    }
+  ],
+  "patent": null,
+  "catalogPage": {
+    "pageId": "p58",
+    "printed": "58"
+  }
+}
