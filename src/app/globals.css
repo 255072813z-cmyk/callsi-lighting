@@ -4,7 +4,7 @@
    no Google Fonts or other CDNs (China-safe). */
 @theme {
   --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter", "Helvetica Neue", "Segoe UI",
-    Roboto, Arial, sans-serif;
+    Roboto, Arial, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
   --font-mono: "SF Mono", ui-monospace, "JetBrains Mono", Menlo, Consolas, monospace;
 
   --color-bg: #000000;
@@ -32,6 +32,11 @@
 
 @layer base {
   html { color-scheme: dark; -webkit-text-size-adjust: 100%; scroll-padding-top: 76px; }
+  /* Chinese: the tight Latin tracking crowds CJK glyphs. Russian: long words, so allow hyphenation. */
+  html:lang(zh-CN) * { letter-spacing: 0 !important; }
+  html:lang(ru) :where(h1, h2, h3, p, li, dd, dt) { hyphens: auto; }
+  /* a <fieldset> is min-content wide by default; long legends (Russian) must wrap, not widen the page */
+  fieldset { min-inline-size: 0; }
   body {
     @apply bg-bg text-ink font-sans antialiased;
     font-size: 17px;

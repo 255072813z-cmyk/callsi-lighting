@@ -2,10 +2,11 @@
 import Link from "next/link";
 import { useState, type ReactNode } from "react";
 import type { Pic, Spec, Variant } from "@/lib/types";
-import { SPEC_GROUPS, SPEC_LABELS, VARIANT_ORDER } from "@/lib/specs";
+import { SPEC_GROUPS, VARIANT_ORDER } from "@/lib/specs";
 import { specList, useSpecList } from "@/lib/storage";
 import { Picture } from "./Picture";
 import { QtyStepper } from "./QtyStepper";
+import { useLp, useT } from "./LocaleProvider";
 
 type Props = {
   seriesId: string; name: string; variants: Variant[]; powerOptions: string[] | null; specs: Spec[];
@@ -15,7 +16,6 @@ type Props = {
 
 // 34 series print one model code for several wattages or sizes; then that value is what tells the options apart.
 const PICK_KEYS = ["power", "dimensions", "moduleSize", "cutout", "beamAngle"] as const;
-const PICK_LEAD: Record<string, string> = { power: "Wattage.", dimensions: "Size.", moduleSize: "Size.", cutout: "Size.", beamAngle: "Beam angle." };
 
 function StepTitle({ lead, rest }: { lead: string; rest: string }) {
   return (
@@ -28,6 +28,10 @@ function StepTitle({ lead, rest }: { lead: string; rest: string }) {
 /** Overview (gallery + Apple Store-style steps) and Tech Specs share one selection, so the specs always show the
  *  chosen model. Every value is the printed one: series-level specs, with the variant's own values where printed. */
 export function ProductView(p: Props) {
+  const T = useT();
+  const t = T.product;
+  const L = useLp();
+  const SPEC_LABELS = T.specLabels;
   const [vi, setVi] = useState(0);
   const [power, setPower] = useState<string | undefined>(p.powerOptions?.[0]);
   const [qty, setQty] = useState(1);
@@ -43,8 +47,8 @@ export function ProductView(p: Props) {
   const labelOf = (key: string) => p.specs.find((s) => s.key === key)?.label ?? SPEC_LABELS[key] ?? key;
   const keys = [...new Set([...p.specs.map((s) => s.key), ...VARIANT_ORDER.filter((k) => v.specs[k])])];
   const grouped = new Set(SPEC_GROUPS.flatMap((g) => g.keys));
-  const groups = [...SPEC_GROUPS, { title: "Other", keys: keys.filter((k) => !grouped.has(k) && k !== "model") }]
-    .map((g) => ({ title: g.title, items: g.keys.filter((k) => keys.includes(k) && valueOf(k)).map((k) => ({ k, label: labelOf(k), value: valueOf(k)! })) }))
+  const groups = [...SPEC_GROUPS, { title: t.other, keys: keys.filter((k) => !grouped.has(k) && k !== "model") }]
+    .map((g) => ({ title: T.specGroups[g.title] ?? g.title, items: g.keys.filter((k) => keys.includes(k) && valueOf(k)).map((k) => ({ k, label: labelOf(k), value: valueOf(k)! })) }))
     .filter((g) => g.items.length);
   const cols = VARIANT_ORDER.filter((k) => p.variants.some((x) => x.specs[k]));
   const sameModel = multiV && new Set(p.variants.map((x) => x.model)).size === 1;
@@ -54,7 +58,7 @@ export function ProductView(p: Props) {
   }) : undefined;
   const optTitle = (x: Variant) => (pick ? x.specs[pick]! : x.model);
   const optSub = (x: Variant) => [pick !== "power" && x.specs.power, pick !== "dimensions" && x.specs.dimensions,
-    pick !== "cutout" && x.specs.cutout && `cut-out ${x.specs.cutout}`, pick !== "beamAngle" && x.specs.beamAngle].filter(Boolean).join(" · ");
+    pick !== "cutout" && x.specs.cutout && t.cutout(x.specs.cutout), pick !== "beamAngle" && x.specs.beamAngle].filter(Boolean).join(" · ");
   const cmpCols = cols.filter((k) => k !== pick);
 
   function add() {
@@ -62,7 +66,7 @@ export function ProductView(p: Props) {
     setAdded(true);
     window.setTimeout(() => setAdded(false), 2400);
   }
-  const waText = `Hello CALLSI, I'm interested in ${p.name} — ${v.model}${power ? ` (${power})` : ""}, quantity ${qty}.`;
+  const waText = t.wa(p.name, v.model, power ?? "", qty);
 
   return (
     <>
@@ -74,7 +78,7 @@ export function ProductView(p: Props) {
           <div id="buy" className="mt-12 grid gap-11">
             {multiV && (
               <fieldset>
-                <StepTitle lead={pick ? PICK_LEAD[pick] : "Model."} rest="Which one is right for your project?" />
+                <StepTitle lead={pick ? t.pickLead[pick] : t.modelLead} rest={t.whichOne} />
                 <div className={`mt-5 grid gap-3 ${pick === "power" || pick === "beamAngle" ? "grid-cols-2" : "sm:grid-cols-2"}`}>
                   {p.variants.map((x, i) => (
                     <label key={x.id} className="option" data-checked={i === vi}>
@@ -89,7 +93,7 @@ export function ProductView(p: Props) {
 
             {multiP && (
               <fieldset>
-                <StepTitle lead="Power." rest="Choose the wattage." />
+                <StepTitle lead={t.powerLead} rest={t.chooseWattage} />
                 <div className="mt-5 grid grid-cols-3 gap-3">
                   {p.powerOptions!.map((w) => (
                     <label key={w} className="option items-center text-center" data-checked={w === power}>
@@ -102,7 +106,7 @@ export function ProductView(p: Props) {
             )}
 
             <fieldset>
-              <StepTitle lead="Quantity." rest="How many for this project?" />
+              <StepTitle lead={t.qtyLead} rest={t.howMany} />
               <div className="mt-5"><QtyStepper value={qty} onChange={setQty} /></div>
             </fieldset>
 
@@ -110,20 +114,20 @@ export function ProductView(p: Props) {
               <div className="flex items-center gap-4">
                 {p.thumb && <Picture pic={p.thumb} sizes="76px" className="h-[76px] w-[76px] shrink-0 rounded-[16px] p-2" />}
                 <div className="min-w-0">
-                  <p className="text-[13px] text-subtle">Your selection</p>
+                  <p className="text-[13px] text-subtle">{t.selection}</p>
                   <p className="model truncate text-[19px] font-semibold tracking-[-0.018em]">{v.model}</p>
-                  <p className="text-[14px] text-muted">{[power ?? v.specs.power, `Qty ${qty}`].filter(Boolean).join(" · ")}</p>
+                  <p className="text-[14px] text-muted">{[power ?? v.specs.power, t.qty(qty)].filter(Boolean).join(" · ")}</p>
                 </div>
               </div>
               <button type="button" onClick={add} className="btn-primary btn-lg btn-block mt-6">
                 {added ? (
-                  <><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>Added to Spec List</>
-                ) : "Add to Spec List"}
+                  <><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8.5l3.2 3L13 4.5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" /></svg>{t.added}</>
+                ) : t.add}
               </button>
-              <p className="sr-only" aria-live="polite">{added ? `${v.model} added to your spec list.` : ""}</p>
+              <p className="sr-only" aria-live="polite">{added ? t.addedAria(v.model) : ""}</p>
               <div className="mt-5 flex flex-wrap items-center justify-center gap-x-7 gap-y-2 text-[15px]">
-                {inList && <Link href="/spec-list/" className="link-more">Review spec list</Link>}
-                <Link href="/contact/" className="link-more">Ask a question</Link>
+                {inList && <Link href={L("/spec-list/")} className="link-more">{t.review}</Link>}
+                <Link href={L("/contact/")} className="link-more">{t.ask}</Link>
                 {p.whatsapp && (
                   <a className="link-more" href={`${p.whatsapp}${encodeURIComponent(waText)}`} target="_blank" rel="noopener">WhatsApp</a>
                 )}
@@ -135,7 +139,7 @@ export function ProductView(p: Props) {
 
       {p.overview && (
         <section id="overview" aria-labelledby="overview-h" className="mt-24 sm:mt-32">
-          <h2 id="overview-h" className="t-headline">Overview</h2>
+          <h2 id="overview-h" className="t-headline">{t.overview}</h2>
           <div className="mt-8 border-t border-line pt-8 sm:mt-12 sm:pt-10">{p.overview}</div>
         </section>
       )}
@@ -143,28 +147,28 @@ export function ProductView(p: Props) {
       {/* ------------------------------------------------------------------ Apple Tech Specs layout */}
       <section id="specs" aria-labelledby="specs-h" className="mt-24 sm:mt-32">
         <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-3 pb-8 sm:pb-12">
-          <h2 id="specs-h" className="t-headline">Tech Specs</h2>
-          <Link href={`/products/${p.seriesId}/sheet/`} className="link-more text-[17px]">Spec sheet (A4)</Link>
+          <h2 id="specs-h" className="t-headline">{t.techSpecs}</h2>
+          <Link href={L(`/products/${p.seriesId}/sheet/`)} className="link-more text-[17px]">{t.sheet}</Link>
         </div>
-        <SpecRow title="Model">
+        <SpecRow title={t.model}>
           <div className="sm:col-span-2">
-            <dt className="sr-only">Model</dt>
+            <dt className="sr-only">{t.model}</dt>
             <dd className="model text-[28px] font-semibold leading-tight tracking-[-0.022em]">{v.model}</dd>
             {multiV && (
               <dd className="mt-2 text-[15px] text-muted">
-                One of {p.variants.length} variants. <a href="#compare" className="link">Compare all</a>
+                {t.oneOf(p.variants.length)} <a href="#compare" className="link">{t.compareAll}</a>
               </dd>
             )}
           </div>
         </SpecRow>
         {groups.length === 0 && (
-          <SpecRow title="Details">
+          <SpecRow title={t.details}>
             <div className="sm:col-span-2">
-              <dt className="sr-only">Details</dt>
+              <dt className="sr-only">{t.details}</dt>
               <dd className="max-w-[560px] text-[17px] leading-[1.45] text-muted">
-                The catalogue prints no further technical data for this model.{" "}
-                {p.overview && <><a href="#overview" className="link">See the overview</a>, or </>}
-                <Link href="/contact/" className="link">{p.overview ? "ask us" : "Ask us"}</Link> for details.
+                {t.noData}{" "}
+                {p.overview && <><a href="#overview" className="link">{t.seeOverview}</a> · </>}
+                <Link href={L("/contact/")} className="link">{t.askDetails}</Link>
               </dd>
             </div>
           </SpecRow>
@@ -188,14 +192,16 @@ export function ProductView(p: Props) {
 
       {multiV && cols.length > 0 && (
         <section id="compare" aria-labelledby="compare-h" className="mt-20 sm:mt-28">
-          <h2 id="compare-h" className="t-title">Compare all {p.variants.length} variants{sameModel ? <> of <span className="model whitespace-nowrap">{v.model}</span></> : null}.</h2>
+          <h2 id="compare-h" className="t-title">{sameModel
+            ? <>{t.compareTitleOf(p.variants.length)[0]}<span className="model whitespace-nowrap">{v.model}</span>{t.compareTitleOf(p.variants.length)[1]}</>
+            : t.compareTitle(p.variants.length).join("")}</h2>
           <div className="mt-6 overflow-x-auto rounded-[var(--radius-card)] bg-surface">
             <table className="w-full min-w-[620px] text-left text-[15px]">
               <thead>
                 <tr className="border-b border-line text-[13px] text-subtle">
-                  <th scope="col" className="px-5 py-4 font-semibold">{pick ? SPEC_LABELS[pick] : "Model"}</th>
+                  <th scope="col" className="px-5 py-4 font-semibold">{pick ? SPEC_LABELS[pick] : t.model}</th>
                   {cmpCols.map((k) => <th key={k} scope="col" className="px-5 py-4 font-semibold">{SPEC_LABELS[k]}</th>)}
-                  <th scope="col" className="px-5 py-4"><span className="sr-only">Select</span></th>
+                  <th scope="col" className="px-5 py-4"><span className="sr-only">{t.select}</span></th>
                 </tr>
               </thead>
               <tbody>
@@ -204,8 +210,8 @@ export function ProductView(p: Props) {
                     <th scope="row" className={`${pick ? "num" : "model"} whitespace-nowrap px-5 py-3.5 font-semibold`}>{optTitle(x)}</th>
                     {cmpCols.map((k) => <td key={k} className="px-5 py-3.5 text-muted">{x.specs[k] ?? "—"}</td>)}
                     <td className="px-5 py-3.5 text-right">
-                      {i === vi ? <span className="text-[13px] text-subtle">Selected</span> : (
-                        <a href="#buy" className="link text-[14px]" onClick={() => setVi(i)}>Select</a>
+                      {i === vi ? <span className="text-[13px] text-subtle">{t.selected}</span> : (
+                        <a href="#buy" className="link text-[14px]" onClick={() => setVi(i)}>{t.select}</a>
                       )}
                     </td>
                   </tr>

@@ -1,5 +1,6 @@
 "use client";
 import { useId, useState, type CSSProperties } from "react";
+import { useT } from "./LocaleProvider";
 
 /** Approximate sRGB colour of a black-body source (Tanner Helland's fit), for display only. */
 function kelvinToRgb(k: number): [number, number, number] {
@@ -18,20 +19,21 @@ const toP = (k: number) => (Math.log(k) - Math.log(MIN)) / (Math.log(MAX) - Math
 // The colour temperatures printed in the catalogue's CCT chart (JLS-PLC24V-400W page).
 const PRINTED = [1800, 2200, 2700, 3000, 3500, 4000, 5700, 6500, 8000, 15000, 17000, 20000, 24000];
 const PRESETS = [1800, 3000, 4000, 6500, 15000, 24000];
-const toneOf = (k: number) => (k < 3300 ? "Warm white" : k <= 5300 ? "Neutral white" : k <= 8000 ? "Cool white" : "Blue-white");
+const toneOf = (k: number) => (k < 3300 ? "warm" : k <= 5300 ? "neutral" : k <= 8000 ? "cool" : "blue") as "warm" | "neutral" | "cool" | "blue";
 
 export function CctSlider() {
   const id = useId();
+  const t = useT().cct;
   const [k, setK] = useState(3000);
   const [r, g, b] = kelvinToRgb(k);
   const c = `${r} ${g} ${b}`;
-  const tone = toneOf(k);
+  const tone = t.tone[toneOf(k)];
   const track = Array.from({ length: 14 }, (_, i) => `rgb(${kelvinToRgb(toK(i / 13)).join(" ")})`).join(", ");
 
   return (
     <div className="flex h-full flex-col">
-      <p className="eyebrow-sm">Colour temperature</p>
-      <h3 className="t-title mt-2">Full-CCT. <span className="text-subtle">1800K to 24000K.</span></h3>
+      <p className="eyebrow-sm">{t.eyebrow}</p>
+      <h3 className="t-title mt-2">{t.title} <span className="text-subtle">{t.range}</span></h3>
 
       {/* a wall, grazed by a linear light in the chosen colour */}
       <div className="relative mt-7 min-h-[260px] flex-1 overflow-hidden rounded-[20px] bg-[#060606] sm:min-h-[320px]">
@@ -50,10 +52,10 @@ export function CctSlider() {
         </div>
       </div>
 
-      <label htmlFor={id} className="sr-only">Colour temperature in kelvin</label>
+      <label htmlFor={id} className="sr-only">{t.label}</label>
       <div className="relative mt-6">
         <input id={id} type="range" min={0} max={1000} step={1} value={Math.round(toP(k) * 1000)}
-          onChange={(e) => setK(toK(Number(e.target.value) / 1000))} aria-valuetext={`${k} kelvin, ${tone}`}
+          onChange={(e) => setK(toK(Number(e.target.value) / 1000))} aria-valuetext={t.valueText(k, tone)}
           className="cct-range" style={{ "--track": `linear-gradient(90deg, ${track})` } as CSSProperties} />
         <div aria-hidden="true" className="pointer-events-none absolute inset-x-[15px] top-[34px] h-1.5">
           {PRINTED.map((v) => (
@@ -61,13 +63,13 @@ export function CctSlider() {
           ))}
         </div>
       </div>
-      <div className="mt-6 flex flex-wrap gap-2" role="group" aria-label="Catalogue colour temperatures">
+      <div className="mt-6 flex flex-wrap gap-2" role="group" aria-label={t.presets}>
         {PRESETS.map((v) => (
           <button key={v} type="button" className="chip num" aria-pressed={k === v} onClick={() => setK(v)}>{v}K</button>
         ))}
       </div>
       <p className="mt-5 text-[12px] leading-snug text-subtle">
-        Tick marks show the colour temperatures listed in the catalogue. On-screen colour is an approximation.
+        {t.note}
       </p>
     </div>
   );

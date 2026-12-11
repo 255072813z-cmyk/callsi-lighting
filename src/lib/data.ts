@@ -1,5 +1,7 @@
 // Build-time data access (server components only). Everything comes from src/data, which holds English,
-// site-safe data only (Chinese originals and review notes live in reports/source, never here).
+// site-safe data only (Chinese originals and review notes live in reports/source, never here). Other languages
+// are the same records passed through src/i18n/data.json (see lib/translate.ts); filters (voltages, controls,
+// power ranges) are always derived from the English record so every language filters the same way.
 import "server-only";
 import fs from "node:fs";
 import path from "node:path";
@@ -7,15 +9,21 @@ import catalogJson from "@/data/catalog.json";
 import siteJson from "@/data/site.json";
 import siteMediaJson from "@/data/site-media.json";
 import { pic } from "./assets";
+import type { Locale } from "./i18n";
+import { deepTd, td, tv } from "./translate";
+import { UI } from "@/i18n/ui";
 import type { Category, Section, Series, SeriesCard } from "./types";
 
 export const site = siteJson;
+const siteCache: Partial<Record<Locale, typeof siteJson>> = {};
+/** Company facts in a given language (certifications, phone and figures stay as they are). */
+export const siteFor = (l: Locale) => (siteCache[l] ??= deepTd(l, siteJson));
 
 const DIR = path.join(process.cwd(), "src", "data", "products");
 const order = (catalogJson as { series: Record<string, { order: number }> }).series;
 
 let cache: Series[] | null = null;
-export function allSeries(): Series[] {
+function englishSeries(): Series[] {
   if (!cache) {
     cache = fs.readdirSync(DIR).filter((f) => f.endsWith(".json"))
       .map((f) => JSON.parse(fs.readFileSync(path.join(DIR, f), "utf8")) as Series)
@@ -24,30 +32,53 @@ export function allSeries(): Series[] {
   return cache;
 }
 
-export function getSeries(id: string): Series | undefined {
-  return allSeries().find((s) => s.id === id);
+const mapVals = (o: Record<string, string>, f: (v: string) => string) =>
+  Object.fromEntries(Object.entries(o).map(([k, v]) => [k, f(v)]));
+
+function localize(s: Series, l: Locale): Series {
+  if (l === "en") return s;
+  const labels = UI[l].specLabels;
+  return {
+    ...s, name: td(l, s.name), description: td(l, s.description), features: s.features.map((f) => td(l, f)),
+    specs: s.specs.map((x) => ({ ...x, label: labels[x.key] ?? td(l, x.label), value: tv(l, x.value) })),
+    variants: s.variants.map((v) => ({ ...v, specs: mapVals(v.specs, (x) => tv(l, x)) })),
+    powerOptions: s.powerOptions?.map((p) => tv(l, p)) ?? null,
+    images: s.images.map((i) => ({ ...i, label: td(l, i.label) })),
+    patent: s.patent && { ...s.patent, label: td(l, s.patent.label) },
+  };
 }
 
-export function sections(): Section[] {
+const seriesCache: Partial<Record<Locale, Series[]>> = {};
+export function allSeries(l: Locale = "en"): Series[] {
+  return (seriesCache[l] ??= englishSeries().map((s) => localize(s, l)));
+}
+
+export function getSeries(id: string, l: Locale = "en"): Series | undefined {
+  return allSeries(l).find((s) => s.id === id);
+}
+
+export function sections(l: Locale = "en"): Section[] {
   const s = (catalogJson as { sections: Record<string, Section> }).sections;
-  const used = new Set(allSeries().map((x) => x.section));
-  return Object.values(s).filter((x) => used.has(x.slug)).sort((a, b) => a.order - b.order);
+  const used = new Set(englishSeries().map((x) => x.section));
+  return Object.values(s).filter((x) => used.has(x.slug)).sort((a, b) => a.order - b.order)
+    .map((x) => l === "en" ? x : { ...x, title: td(l, x.title),
+      categories: x.categories.map((c) => ({ ...c, name: td(l, c.name), blurb: td(l, c.blurb) })) });
 }
 
-export function section(slug: string): Section | undefined {
-  return sections().find((s) => s.slug === slug);
+export function section(slug: string, l: Locale = "en"): Section | undefined {
+  return sections(l).find((s) => s.slug === slug);
 }
 
 const pageNo = (p: string) => Number(p.replace(/\D/g, "")) || 0;
 
 /** The catalogue category a series sits under: the last category heading printed at or before its page. */
-export function categoryOf(s: Series): string {
-  if (s.productType === "power-supply" || s.productType === "controller") return "Power Supply & Control";
-  const cats: Category[] = section(s.section)?.categories ?? [];
+export function categoryOf(s: Series, l: Locale = "en"): string {
+  if (s.productType === "power-supply" || s.productType === "controller") return td(l, "Power Supply & Control");
+  const cats: Category[] = section(s.section, l)?.categories ?? [];
   let best: Category | undefined;
   for (const c of [...cats].sort((a, b) => pageNo(a.page) - pageNo(b.page)))
     if (pageNo(c.page) <= pageNo(s.catalogPage.pageId)) best = c;
-  return best?.name ?? cats[0]?.name ?? section(s.section)?.title ?? "";
+  return best?.name ?? cats[0]?.name ?? section(s.section, l)?.title ?? "";
 }
 
 export function specValue(s: Series, key: string): string | null {
@@ -91,38 +122,40 @@ export function heroImage(s: Series) {
   return s.images.find((i) => i.role === "product") ?? s.images.find((i) => i.role === "detail") ?? null;
 }
 
-export function variantSummary(v: Series["variants"][number]): string {
-  return [v.specs.power, v.specs.dimensions, v.specs.cutout && `cut-out ${v.specs.cutout}`, v.specs.beamAngle]
+export function variantSummary(v: Series["variants"][number], l: Locale = "en"): string {
+  return [v.specs.power, v.specs.dimensions, v.specs.cutout && UI[l].product.cutout(v.specs.cutout), v.specs.beamAngle]
     .filter(Boolean).join(" · ");
 }
 
-export function card(s: Series): SeriesCard {
+/** Card for a series (s may be in any language; filters always come from the English record). */
+export function card(s: Series, l: Locale = "en"): SeriesCard {
+  const en = englishSeries().find((x) => x.id === s.id) ?? s;
   const h = heroImage(s);
-  const sec = section(s.section);
+  const sec = section(s.section, l);
   return {
-    id: s.id, name: s.name, section: s.section, sectionTitle: sec?.title ?? s.section, category: categoryOf(s),
-    productType: s.productType, models: s.models, ip: specValue(s, "ipRating"), voltages: voltagesOf(s),
-    controls: controlsOf(s), powerRange: powerRangeOf(s),
-    variants: s.variants.map((v) => ({ id: v.id, model: v.model, summary: variantSummary(v) })),
+    id: s.id, name: s.name, section: s.section, sectionTitle: sec?.title ?? s.section, category: categoryOf(s, l),
+    productType: s.productType, models: s.models, ip: specValue(en, "ipRating"), voltages: voltagesOf(en),
+    controls: controlsOf(en).map((c) => td(l, c)), powerRange: powerRangeOf(en),
+    variants: s.variants.map((v) => ({ id: v.id, model: v.model, summary: variantSummary(v, l) })),
     powerOptions: s.powerOptions, pic: h ? pic(h, `${s.name} ${s.models.join(" / ")}`, 800) : null,
     patent: !!s.patent,
   };
 }
 
-export function allCards(): SeriesCard[] {
-  return allSeries().map(card);
+export function allCards(l: Locale = "en"): SeriesCard[] {
+  return allSeries(l).map((s) => card(s, l));
 }
 
-export function wechatQrs() {
+export function wechatQrs(l: Locale = "en") {
   const media = siteMediaJson as Record<string, { width: number; height: number; files: { w: number; h: number; path: string }[] }>;
-  return site.contact.wechatQr.map((q) => {
+  return siteFor(l).contact.wechatQr.map((q) => {
     const m = media[q.key];
     return m ? { label: q.label, pic: pic({ ...m, presentation: "studio-frame" }, q.label, 400) } : null;
   }).filter((x): x is NonNullable<typeof x> => !!x);
 }
 
 export const stats = () => {
-  const s = allSeries();
+  const s = englishSeries();
   return {
     series: s.length,
     variants: s.reduce((a, x) => a + x.variants.length, 0),

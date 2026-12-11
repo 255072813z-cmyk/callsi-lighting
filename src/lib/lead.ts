@@ -20,12 +20,13 @@ export type Lead = {
   website?: string; // honeypot
 };
 
-export type LeadResult = { ok: true } | { ok: false; error: string };
+/** Errors are codes; the form shows them in the page's language. */
+export type LeadResult = { ok: true } | { ok: false; error: "invalid" | "none" | "http" | "network"; status?: number };
 
 export async function submitLead(lead: Lead): Promise<LeadResult> {
   if (lead.website) return { ok: true }; // a bot filled the hidden field: pretend success, send nothing
   if (!lead.name.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(lead.email.trim()))
-    return { ok: false, error: "Please enter your name and a valid e-mail address." };
+    return { ok: false, error: "invalid" };
   const body = { ...lead, page: lead.page ?? (typeof location !== "undefined" ? location.href : ""), website: undefined };
   const subject = `[CALLSI website] ${lead.kind} from ${lead.name}${lead.company ? ` (${lead.company})` : ""}`;
   const { provider, endpoint, formspreeId, web3formsKey } = config.lead;
@@ -37,7 +38,7 @@ export async function submitLead(lead: Lead): Promise<LeadResult> {
     url = "https://api.web3forms.com/submit";
     payload = { ...body, access_key: web3formsKey, subject, from_name: "CALLSI website" };
   } else if (provider === "none") {
-    return { ok: false, error: "Online forms are not connected yet. Please call or message us instead." };
+    return { ok: false, error: "none" };
   } else {
     url = endpoint;
     payload = { ...body, subject };
@@ -51,9 +52,9 @@ export async function submitLead(lead: Lead): Promise<LeadResult> {
     });
     clearTimeout(t);
     if (res.ok) return { ok: true };
-    return { ok: false, error: `The form could not be sent (error ${res.status}). Please try again or contact us directly.` };
+    return { ok: false, error: "http", status: res.status };
   } catch {
-    return { ok: false, error: "The form could not be sent — please check your connection, or contact us directly." };
+    return { ok: false, error: "network" };
   }
 }
 

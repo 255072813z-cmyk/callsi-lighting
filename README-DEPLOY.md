@@ -122,9 +122,24 @@ The catalogue pipeline in `scripts/` (Python) regenerates `src/data/` and the pr
 local source files. After a re-run, commit `src/data/`, push, and run `npm run deploy`.
 With the bucket setup, run `npm run assets:sync` before pushing instead; Cloudflare then rebuilds on its own.
 
+New or changed catalogue text also needs its Chinese and Russian versions in `src/i18n/data.json` (keyed by the
+English string). `npm run i18n:check` (also run by `npm run deploy`) lists anything left untranslated.
+
+## 8a. Languages
+
+- English at the root (`/products/…`), Chinese under `/zh/`, Russian under `/ru/`. Every page exists in all three;
+  a switcher in the header links to the same page in the other languages, and each page carries hreflang links.
+- Routes: `src/app/(en)/…` and `src/app/[lang]/…` are thin wrappers; the pages themselves are in `src/views/`.
+- Interface text: `src/i18n/ui.ts` (one object per language, same keys). Catalogue and company text:
+  `src/i18n/data.json`. The Chinese follows the catalogue's own wording; the Russian is translated from English and
+  should be checked by a native speaker.
+- Model codes and printed values (W, V, mm, IP, K) are never translated.
+- `/zh/` and `/ru/` have their own 404 page (`out/zh/404.html`, `out/ru/404.html`, copied by the deploy script).
+
 ## 9. Content rules (do not break when editing)
 
-- English only on public pages; no prices, MOQ or lead times.
+- English pages contain no Chinese (except the language switcher's "中文" link); Chinese only under `/zh/`,
+  Russian only under `/ru/`. No prices, MOQ or lead times in any language.
 - Model codes exactly as printed in the catalogue.
 - Certifications: CE, RoHS, ETL, ISO 9001 only; warranty 2–3 years.
 - The design patent ZL 2021 3 0705892.6 appears only on JLS‑XT2223A48.

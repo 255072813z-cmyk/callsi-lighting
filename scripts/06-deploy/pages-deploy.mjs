@@ -71,6 +71,13 @@ for (const [path, meta] of Object.entries(list)) {
 }
 console.log(`Copied ${Object.keys(list).length} images (${(bytes / 1e6).toFixed(1)} MB) into out/media/`);
 
+// Language 404 pages: Cloudflare Pages serves the nearest 404.html up the folder tree, so /zh/… and /ru/…
+// get theirs from out/zh/404.html and out/ru/404.html (built from app/[lang]/404).
+for (const lang of ["zh", "ru"]) copyFileSync(join(OUT, lang, "404", "index.html"), join(OUT, lang, "404.html"));
+
+// Language checks: no Chinese on English pages, nothing left untranslated on /zh/ and /ru/.
+run("python3", ["-I", "scripts/07-i18n/check_i18n.py", "out"]);
+
 // 3. Response headers. Image URLs carry ?v=<md5>, so a changed image always gets a new URL and
 //    images can be cached for a year.
 writeFileSync(join(OUT, "_headers"), [
