@@ -13,7 +13,8 @@
     "assets:list": "node scripts/05-sync-s3/public-assets.mjs",
     "assets:serve": "node scripts/05-sync-s3/serve-assets.mjs",
     "assets:sync": "node scripts/05-sync-s3/sync-s3.mjs",
-    "assets:sync:dry": "node scripts/05-sync-s3/sync-s3.mjs --dry-run"
+    "assets:sync:dry": "node scripts/05-sync-s3/sync-s3.mjs --dry-run",
+    "deploy": "node scripts/06-deploy/pages-deploy.mjs"
   },
   "dependencies": {
     "@fontsource/inter": "5.3.1",

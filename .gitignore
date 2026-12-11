@@ -30,6 +30,7 @@ reports/
 __pycache__/
 *.pyc
 .asset-manifest*.json
+.wrangler/
 
 # --- Next.js ---
 node_modules/

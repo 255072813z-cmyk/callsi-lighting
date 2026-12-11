@@ -1,7 +1,8 @@
 # CALLSI Lighting website — build & deploy
 
 Static Next.js site (`output: "export"`). Product data lives in `src/data/` (in git).
-Images do **not** live in git: they are served from S3‑compatible storage at `NEXT_PUBLIC_ASSET_BASE_URL`.
+Images do **not** live in git. In the current setup they are uploaded from this machine with every deploy and
+served from `/media/` on the site itself (section 4). The alternative is S3‑compatible storage at `NEXT_PUBLIC_ASSET_BASE_URL`.
 Raw catalogue material (CDR/PDF/DWG/3D, ~2 GB) stays on the local machine and is ignored by git.
 
 ## 1. Requirements
@@ -20,7 +21,7 @@ npm run dev                         # site on http://localhost:3000
 
 `npm run build` writes the finished site to `out/`; `npm run preview` serves `out/` on :3000.
 
-## 3. Images → object storage
+## 3. Images → object storage (only for the bucket setup in section 5)
 
 Use any S3‑compatible bucket with a public (CDN) domain. For visitors in mainland China, a bucket on
 Alibaba OSS or Tencent COS (with an ICP‑filed domain) is the reliable choice; Cloudflare R2 works well outside China.
@@ -41,7 +42,44 @@ Alibaba OSS or Tencent COS (with an ICP‑filed domain) is the reliable choice; 
 
 Image URLs carry `?v=<md5>`, so replacing a file never serves a stale cached copy.
 
-## 4. Deploy the site — Cloudflare Pages (recommended)
+## 4. Deploy the site: Cloudflare Pages direct upload (current setup)
+
+The site is live at https://callsi-lighting.pages.dev. It runs on the Cloudflare Pages project `callsi-lighting`,
+production branch `main`. The images are uploaded together with the site from this machine, so no bucket is
+needed. `*.pages.dev` works for visitors abroad but can be slow or blocked in mainland China.
+
+One-time setup on the machine that deploys (the project already exists):
+
+```bash
+npx wrangler@4.173.1 login --scopes account:read user:read pages:write --use-keyring
+npx wrangler@4.173.1 pages project create callsi-lighting --production-branch main
+```
+
+Every deploy needs `processed-assets/` on this machine:
+
+```bash
+npm run deploy                                      # build, copy images into out/media/, upload
+npm run deploy -- --dry-run                         # build and stage out/ only
+npm run deploy -- --site https://www.your-domain    # after attaching a custom domain to the project
+```
+
+`scripts/06-deploy/pages-deploy.mjs` does four things:
+
+1. Builds with `NEXT_PUBLIC_SITE_URL=<site>`, `NEXT_PUBLIC_ASSET_BASE_URL=<site>/media` and
+   `NEXT_PUBLIC_LEAD_PROVIDER=function`.
+2. Copies the images listed in `src/data/assets.json` into `out/media/`, checking each MD5.
+3. Writes `out/_headers`, which caches `/media/*` for a year.
+4. Uploads `out/` plus `functions/` with Wrangler.
+
+The optional public settings `NEXT_PUBLIC_CONTACT_EMAIL` and `NEXT_PUBLIC_WHATSAPP_NUMBER` come from the
+environment or from `.env.local`.
+
+To set up the form secrets, open the Cloudflare dashboard → Workers & Pages → `callsi-lighting` → Settings →
+Variables and Secrets (Production). Add `RESEND_API_KEY` as a secret and `LEAD_TO_EMAIL` as text. A Resend
+account without a verified domain can only send to its own sign-up address. Then run `npm run deploy` again,
+because Pages applies variable changes only to new deployments.
+
+## 5. Alternative: Cloudflare Pages connected to GitHub, images in a bucket
 
 1. Cloudflare dashboard → Workers & Pages → Create → Pages → connect the GitHub repo `callsi-lighting`, branch `main`.
 2. Build command `npm run build`, output directory `out`.
@@ -63,7 +101,7 @@ Image URLs carry `?v=<md5>`, so replacing a file never serves a stale cached cop
 
 **Always set `NEXT_PUBLIC_SITE_URL`** — without it canonical URLs, the sitemap and JSON‑LD point at localhost.
 
-## 5. Other static hosts (OSS/COS static website, Nginx, Vercel, Netlify)
+## 6. Other static hosts (OSS/COS static website, Nginx, Vercel, Netlify)
 
 Upload the contents of `out/`. Folder pages use trailing slashes (`/products/xyz/index.html`).
 There is no `/api/lead` on these hosts, so set `NEXT_PUBLIC_LEAD_PROVIDER=formspree` (with
@@ -71,19 +109,20 @@ There is no `/api/lead` on these hosts, so set `NEXT_PUBLIC_LEAD_PROVIDER=formsp
 Note: Formspree / Web3Forms are hosted outside China and may be slow there; for China‑hosted deployments,
 point `NEXT_PUBLIC_LEAD_ENDPOINT` at your own endpoint that accepts the same JSON.
 
-## 6. Forms
+## 7. Forms
 
 - Fields: name, e‑mail (required), company, country, phone, message; spec‑list inquiries attach the list as text.
 - Anti‑spam: hidden honeypot field `website`; bots that fill it get a fake "success" and nothing is sent.
 - Plain `fetch` + JSON, no third‑party scripts — works in WeChat's in‑app browser.
 - Downloads unlock after one form and are remembered in the visitor's browser for 30 days.
 
-## 7. Updating products
+## 8. Updating products
 
 The catalogue pipeline in `scripts/` (Python) regenerates `src/data/` and the processed images from the
-local source files. After a re-run: `npm run assets:sync`, commit `src/data/`, push — Cloudflare rebuilds.
+local source files. After a re-run, commit `src/data/`, push, and run `npm run deploy`.
+With the bucket setup, run `npm run assets:sync` before pushing instead; Cloudflare then rebuilds on its own.
 
-## 8. Content rules (do not break when editing)
+## 9. Content rules (do not break when editing)
 
 - English only on public pages; no prices, MOQ or lead times.
 - Model codes exactly as printed in the catalogue.
